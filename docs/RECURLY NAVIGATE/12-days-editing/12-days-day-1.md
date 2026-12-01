@@ -6,6 +6,9 @@ metadata:
   robots: index
 ---
 <HTMLBlock>{`
+<script src="//go.recurly.com/js/forms2/js/forms2.min.js"></script> <form id="mktoForm_2342"></form> <script>MktoForms2.loadForm("//go.recurly.com", "439-LSC-903", 2342);</script>
+
+
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
@@ -439,6 +442,7 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
         </div>
       </div>
       <div class="rc-points-indicator">
+
         Tier 1: Kickoff challenge
       </div>
     </div>
@@ -457,6 +461,7 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
           <iframe src="https://share.synthesia.io/embeds/videos/1a464b2c-f916-480a-9332-490d201eddad" loading="lazy" title="Synthesia video player - Compass AI Skills: Documentation Search - Knowledge Agent" allowfullscreen allow="encrypted-media; fullscreen; microphone; screen-wake-lock;"></iframe>
         </div>
         <div class="rc-video-caption">
+
           Learn how to prompt Compass for complex pricing model comparisons, gateway prerequisites, and retry settings.
         </div>
       </div>
@@ -473,6 +478,7 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
           <span class="rc-prompt-badge">Gateway rules</span>
           <h4>Prerequisite check</h4>
           <div class="rc-prompt-box">
+
             "What are the specific requirements for enabling automated Account Updater with our payment gateway?"
           </div>
         </div>
@@ -481,6 +487,7 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
           <span class="rc-prompt-badge">Pricing models</span>
           <h4>Model comparison</h4>
           <div class="rc-prompt-box">
+
             "Explain the functional difference between tiered pricing and volume pricing for customer add-ons."
           </div>
         </div>
@@ -489,6 +496,7 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
           <span class="rc-prompt-badge">Dunning logic</span>
           <h4>Cadence optimization</h4>
           <div class="rc-prompt-box">
+
             "Why does Recurly recommend a 27-day dunning window for standard monthly billing plans?"
           </div>
         </div>
@@ -525,6 +533,7 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
           </iframe>
         </div>
         <div class="rc-form-caption">
+
           Trouble viewing the form? You can also <a href="https://www.wrike.com/forms/ABSCXHL7RH4EAC5A/12-Days-of-Optimization:-Day-1" target="_blank" rel="noopener noreferrer" class="rc-inline-link rp-anchor">open the standalone submission form in a new tab →</a>
         </div>
       </div>
