@@ -273,7 +273,7 @@ body { background: #ffffff !important; }
         <span class="rc-eyebrow">The Recurly Customer Awards</span>
         <h3>Your success deserves a spotlight</h3>
         <p>Just like a star crowns the top of the tree, Recurly merchants are earning their own crowning moments. Merchants on our platform average an 18x return on investment, and more than 130 customers have reached 20x revenue growth.</p>
-        <p>Take a look at the Customer Awards page to see the teams being celebrated, and to see how your story could be next.</p>
+        <p>Check out our brand new Customer Awards Program and submit your team's story! The first award could be yours!</p>
       </div>
     </div>
 
