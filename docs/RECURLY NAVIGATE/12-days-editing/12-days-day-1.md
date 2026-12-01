@@ -580,7 +580,6 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
 </div>
 `}</HTMLBlock>
 
-<HTMLBlock>{`
 <iframe
   title="Registration form"
   width="100%"
@@ -588,4 +587,3 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
   style="border: 0; display: block; max-width: 100%;"
   srcdoc='<script src="//go.recurly.com/js/forms2/js/forms2.min.js"></script> <form id="mktoForm_2342"></form> <script>MktoForms2.loadForm("//go.recurly.com", "439-LSC-903", 2342);</script>'>
 </iframe>
-`}</HTMLBlock>
