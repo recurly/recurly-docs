@@ -511,26 +511,20 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
     </div>
 
     <!-- Section 4: Wrike Form Section -->
-    <div class="rc-lp-section" id="submit">
-      <h2><i class="fa-solid fa-clipboard-check rc-fa-section"></i> Log your mission &amp; claim 25 points</h2>
-      <p>Submit your task completion directly through the secure form below. Make sure to use the same account email for all 12 submissions so your leaderboard score accumulates correctly!</p>
-
-      <div class="rc-form-card">
-        <div class="rc-form-header">
-          <h4><i class="fa-solid fa-list-check" style="color: var(--yellow); margin-right: 8px;"></i> Day 1 mission submission</h4>
-          <span>+25 points</span>
-        </div>
-        <div class="rc-form-frame">
-          <iframe 
-            src="https://www.wrike.com/forms/ABSCXHL7RH4EAC5A/12-Days-of-Optimization:-Day-1" 
-            height="768" 
-            style="border: none;" 
-            title="12 Days of Optimization: Day 1 Form"
-            loading="lazy">
-          </iframe>
-        </div>
-        <div class="rc-form-caption">
-
+ <!-- Marketo registration form -->
+<div class="rc-form-card">
+  <div class="rc-form-header">
+    <h4><i class="fa-solid fa-clipboard-check" style="color: var(--yellow); margin-right: 8px;"></i> Registration</h4>
+  </div>
+  <div class="rc-form-frame">
+    <iframe
+      title="Registration form"
+      loading="lazy"
+      style="border: none;"
+      srcdoc='<script src="//go.recurly.com/js/forms2/js/forms2.min.js"></script><form id="mktoForm_2342"></form><script>MktoForms2.loadForm("//go.recurly.com", "439-LSC-903", 2342);</script>'>
+    </iframe>
+  </div>
+</div>
           Trouble viewing the form? You can also <a href="https://www.wrike.com/forms/ABSCXHL7RH4EAC5A/12-Days-of-Optimization:-Day-1" target="_blank" rel="noopener noreferrer" class="rc-inline-link rp-anchor">open the standalone submission form in a new tab →</a>
         </div>
       </div>
@@ -580,10 +574,3 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
 </div>
 `}</HTMLBlock>
 
-<iframe
-  title="Registration form"
-  width="100%"
-  height="600"
-  style="border: 0; display: block; max-width: 100%;"
-  srcdoc='<script src="//go.recurly.com/js/forms2/js/forms2.min.js"></script> <form id="mktoForm_2342"></form> <script>MktoForms2.loadForm("//go.recurly.com", "439-LSC-903", 2342);</script>'>
-</iframe>
