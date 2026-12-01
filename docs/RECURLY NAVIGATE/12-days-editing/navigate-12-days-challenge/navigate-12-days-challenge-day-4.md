@@ -95,7 +95,7 @@ body { background: #ffffff !important; }
 .rc-section-head::after { content:""; flex:1; height:1px; background:var(--lightgray); }
 .rc-section-head i { color:var(--poppy); font-size:1.1rem; }
 
-/* STORY CARD */
+/* STORY CARD (image left, text right) */
 .rc-story {
   display:grid; grid-template-columns:300px 1fr; gap:28px; align-items:center;
   background:var(--offwhite); border:1px solid var(--lightgray); border-radius:14px; padding:22px;
@@ -115,6 +115,19 @@ body { background: #ffffff !important; }
 .rc-checks li:last-child { margin-bottom:0; }
 .rc-checks li i { color:var(--green); font-size:1.15rem; margin-top:3px; flex-shrink:0; }
 .rc-checks li strong { color:var(--offblack) !important; }
+
+/* HINT CARD */
+.rc-hint {
+  display:flex; gap:18px; align-items:flex-start; flex-wrap:wrap;
+  background:var(--offwhite); border:1px solid var(--lightgray); border-left:5px solid var(--yellow);
+  border-radius:14px; padding:20px 24px; margin:0 0 22px;
+}
+.rc-hint-icon { font-size:1.4rem; color:var(--offblack); flex-shrink:0; line-height:1.3; }
+.rc-hint-body { flex:1; min-width:240px; }
+.rc-hint-body strong { display:block; font-size:1rem; font-weight:800; color:var(--offblack) !important; margin-bottom:4px; }
+.rc-hint-body p { font-size:.95rem; line-height:1.6; color:var(--darkgray) !important; margin:0 0 8px; }
+.rc-hint-body p:last-child { margin-bottom:0; }
+.rc-hint-body a { font-weight:700; }
 
 /* FORM CARD */
 .rc-form-intro { font-size:1.02rem; line-height:1.6; color:var(--darkgray) !important; margin:0 0 18px; }
@@ -192,6 +205,7 @@ body { background: #ffffff !important; }
   .rc-section-head h2 { font-size:1.2rem; }
   .rc-story h3 { font-size:1.3rem; }
   .rc-form-box { padding:18px 14px 16px; }
+  .rc-form-box iframe { height:1147px; }
   .rc-tease { padding:24px 22px; }
   .rc-tease h3 { font-size:1.3rem; }
   .rc-lp-nav { justify-content:center; }
@@ -253,6 +267,15 @@ body { background: #ffffff !important; }
     <!-- FORM -->
     <div class="rc-section-head rc-rise-4"><i class="fa-solid fa-pen-to-square"></i><h2>Submit your industry</h2></div>
     <p class="rc-form-intro rc-rise-4">Tell us which industry you chose so we can confirm your benchmarks are set up right.</p>
+    <div class="rc-hint rc-rise-4">
+      <i class="fa-solid fa-wand-sparkles rc-hint-icon"></i>
+      <div class="rc-hint-body">
+        <strong>Need a hint?</strong>
+        <p>Go to Configuration → Analytics Settings and scroll down to "Benchmarking" to find your Benchmark Industry Settings.</p>
+        <p>For more information, see the <a href="https://docs.recurly.com/recurly-subscriptions/docs/analytics-settings#benchmarking">Analytics Settings documentation</a>.</p>
+      </div>
+    </div>
+
     <div class="rc-form-box rc-rise-4">
       <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdpji_mA8PB-UYLLQiq5-hSrgAEBvkpNEBil2TbPTsnrooGWQ/viewform?embedded=true" width="100%" height="1147" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
     </div>
