@@ -1,6 +1,43 @@
 ---
 name: CustomerAwardsForm
 ---
+export const CustomerAwardsForm = () => {
+  const SCRIPT_SRC = "https://go.recurly.com/js/forms2/js/forms2.min.js";
+
+  const setup = (node) => {
+    if (!node || node.dataset.started) return;
+    node.dataset.started = "yes";
+
+    const status = node.querySelector("#mkto-status");
+    const say = (msg) => {
+      console.log("[Marketo] " + msg);
+      if (status) status.textContent = msg;
+    };
+
+    const start = () => {
+      try {
+        window.MktoForms2.loadForm("//go.recurly.com", "439-LSC-903", 2342, () => {
+          say("");
+        });
+      } catch (e) {
+        say("Form error: " + e.message);
+      }
+    };
+
+    if (window.MktoForms2) {
+      start();
+      return;
+    }
+
+    say("Loading form...");
+    const script = document.createElement("script");
+    script.src = SCRIPT_SRC;
+    script.async = true;
+    script.onload = () => start();
+    script.onerror = () => say("The form couldn't load. Refresh the page, or email support@recurly.com.");
+    document.head.appendChild(script);
+  };
+
   return (
     <div className="rc-marketo-form">
       <style>{`
@@ -97,3 +134,4 @@ name: CustomerAwardsForm
       </div>
     </div>
   );
+};
