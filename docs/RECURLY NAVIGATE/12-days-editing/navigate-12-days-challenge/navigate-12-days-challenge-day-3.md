@@ -305,7 +305,7 @@ body { background: #ffffff !important; }
       <div class="rc-fact-icon"><i class="fa-solid fa-lightbulb"></i></div>
       <div>
         <strong>Did you know?</strong>
-        <p>Automated dunning saves 72% of at-risk subscribers — but window length is the single biggest lever. Recurly's default is just 10 days, and the docs are blunt about it: the default 10-day window leaves revenue on the table. For monthly plans, <strong>27</strong> days is the recommended sweet spot — just inside the billing cycle, maximum time for retries, and room for a full email sequence. More window means more recovered revenue.</p>
+        <p>Automated dunning saves 72% of at-risk subscribers — but window length is the single biggest lever. Recurly's default is just 10 days, and the docs are blunt about it: the default 10-day window leaves revenue on the table. For monthly plans, 27 days days is the recommended sweet spot — just inside the billing cycle, maximum time for retries, and room for a full email sequence. More window means more recovered revenue.</p>
       </div>
     </div>
 
