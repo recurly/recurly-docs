@@ -245,7 +245,7 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
 }
 .rc-callout-festive .rc-callout-body > strong { color: var(--offblack); }
 
-/* ── WRIKE FORM CONTAINER ── */
+/* ── FORM CONTAINER ── */
 .rc-form-card {
   border: 1px solid var(--lightgray);
   border-radius: 14px;
@@ -286,14 +286,6 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
   max-width: 100%;
   height: 768px;
   border: none;
-}
-.rc-form-caption {
-  padding: 12px 22px;
-  font-size: .83rem;
-  color: var(--gray);
-  background: var(--brightgray);
-  border-top: 1px solid var(--lightgray);
-  line-height: 1.5;
 }
 
 /* ── PATH NAVIGATION BUTTONS ── */
@@ -427,7 +419,7 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
       </div>
     </details>
 
-    <!-- Point Value & Escalation Callout -->
+    <!-- Point Value Callout -->
     <div class="rc-points-banner">
       <div class="rc-points-left">
         <div class="rc-points-badge">
@@ -439,7 +431,6 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
         </div>
       </div>
       <div class="rc-points-indicator">
-
         Tier 1: Kickoff challenge
       </div>
     </div>
@@ -458,7 +449,6 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
           <iframe src="https://share.synthesia.io/embeds/videos/1a464b2c-f916-480a-9332-490d201eddad" loading="lazy" title="Synthesia video player - Compass AI Skills: Documentation Search - Knowledge Agent" allowfullscreen allow="encrypted-media; fullscreen; microphone; screen-wake-lock;"></iframe>
         </div>
         <div class="rc-video-caption">
-
           Learn how to prompt Compass for complex pricing model comparisons, gateway prerequisites, and retry settings.
         </div>
       </div>
@@ -475,7 +465,6 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
           <span class="rc-prompt-badge">Gateway rules</span>
           <h4>Prerequisite check</h4>
           <div class="rc-prompt-box">
-
             "What are the specific requirements for enabling automated Account Updater with our payment gateway?"
           </div>
         </div>
@@ -484,7 +473,6 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
           <span class="rc-prompt-badge">Pricing models</span>
           <h4>Model comparison</h4>
           <div class="rc-prompt-box">
-
             "Explain the functional difference between tiered pricing and volume pricing for customer add-ons."
           </div>
         </div>
@@ -493,7 +481,6 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
           <span class="rc-prompt-badge">Dunning logic</span>
           <h4>Cadence optimization</h4>
           <div class="rc-prompt-box">
-
             "Why does Recurly recommend a 27-day dunning window for standard monthly billing plans?"
           </div>
         </div>
@@ -510,22 +497,23 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
       </div>
     </div>
 
-    <!-- Section 4: Wrike Form Section -->
- <!-- Marketo registration form -->
-<div class="rc-form-card">
-  <div class="rc-form-header">
-    <h4><i class="fa-solid fa-clipboard-check" style="color: var(--yellow); margin-right: 8px;"></i> Registration</h4>
-  </div>
-  <div class="rc-form-frame">
-    <iframe
-      title="Registration form"
-      loading="lazy"
-      style="border: none;"
-      srcdoc='<script src="//go.recurly.com/js/forms2/js/forms2.min.js"></script><form id="mktoForm_2342"></form><script>MktoForms2.loadForm("//go.recurly.com", "439-LSC-903", 2342);</script>'>
-    </iframe>
-  </div>
-</div>
-          Trouble viewing the form? You can also <a href="https://www.wrike.com/forms/ABSCXHL7RH4EAC5A/12-Days-of-Optimization:-Day-1" target="_blank" rel="noopener noreferrer" class="rc-inline-link rp-anchor">open the standalone submission form in a new tab →</a>
+    <!-- Section 4: Log your mission (Marketo form) -->
+    <div class="rc-lp-section" id="submit">
+      <h2><i class="fa-solid fa-clipboard-check rc-fa-section"></i> Log your mission &amp; claim 25 points</h2>
+      <p>Submit your task completion directly through the secure form below. Make sure to use the same account email for all 12 submissions so your leaderboard score accumulates correctly!</p>
+
+      <div class="rc-form-card">
+        <div class="rc-form-header">
+          <h4><i class="fa-solid fa-list-check" style="color: var(--yellow); margin-right: 8px;"></i> Day 1 mission submission</h4>
+          <span>+25 points</span>
+        </div>
+        <div class="rc-form-frame">
+          <iframe
+            title="Registration form"
+            loading="lazy"
+            style="border: none;"
+            srcdoc='<script src="//go.recurly.com/js/forms2/js/forms2.min.js"></script><form id="mktoForm_2342"></form><script>MktoForms2.loadForm("//go.recurly.com", "439-LSC-903", 2342);</script>'>
+          </iframe>
         </div>
       </div>
     </div>
@@ -547,9 +535,6 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
         <a href="mailto:support@recurly.com" class="rc-resource-link"><i class="fa-solid fa-envelope"></i> Contact support</a>
       </div>
     </div>
-
-<script src="//go.recurly.com/js/forms2/js/forms2.min.js"></script> <form id="mktoForm_2342"></form> <script>MktoForms2.loadForm("//go.recurly.com", "439-LSC-903", 2342);</script>
-
 
     <!-- Footer Nav -->
     <div class="rc-footer-nav">
@@ -573,4 +558,3 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
   </div>
 </div>
 `}</HTMLBlock>
-
