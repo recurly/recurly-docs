@@ -6,9 +6,6 @@ metadata:
   robots: index
 ---
 <HTMLBlock>{`
-<script src="//go.recurly.com/js/forms2/js/forms2.min.js"></script> <form id="mktoForm_2342"></form> <script>MktoForms2.loadForm("//go.recurly.com", "439-LSC-903", 2342);</script>
-
-
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
@@ -556,6 +553,9 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
         <a href="mailto:support@recurly.com" class="rc-resource-link"><i class="fa-solid fa-envelope"></i> Contact support</a>
       </div>
     </div>
+
+<script src="//go.recurly.com/js/forms2/js/forms2.min.js"></script> <form id="mktoForm_2342"></form> <script>MktoForms2.loadForm("//go.recurly.com", "439-LSC-903", 2342);</script>
+
 
     <!-- Footer Nav -->
     <div class="rc-footer-nav">
