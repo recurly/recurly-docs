@@ -22,6 +22,7 @@ metadata:
   </div>
 
   <p style="font-size: 15px; margin: 0 0 32px 0; line-height: 1.5; color: #32312D;">
+
     Join our live Customer Success Office Hours, Recurly webinars, and Navigate events below. We're here to answer questions, work through strategy, and drive your success.
   </p>
 
@@ -150,6 +151,7 @@ metadata:
         <h3 style="font-size: 18px; font-weight: 700; margin: 0 0 6px 0; color: #0D0D0B; line-height: 1.2;">From renewal to dispute: Protecting subscription revenue in 2027</h3>
         <p style="font-size: 13px; font-weight: 600; color: #FF9900; margin: 0 0 8px 0;">Catch friction early, stop chargeback abuse, and fix broken customer journeys.</p>
         <p style="font-size: 13px; color: #32312D; margin: 0 0 10px 0; line-height: 1.4;">
+
           Join Recurly and Justt for a pragmatic look at dispute prevention and revenue recovery strategies. Learn how to spot emerging chargeback trends and turn dispute data into actionable operational fixes.
         </p>
         <div style="font-size: 12px; color: #666666; margin-bottom: 8px;">
@@ -235,7 +237,7 @@ metadata:
         <div style="width: 40px; height: 40px; background-color: #FFD706; border-radius: 50%; overflow: hidden; display: flex; justify-content: center; align-items: center;">
           <img src="https://files.readme.io/076d29f534bdfb425daa1ec188ee5fef0e3d1c5f04cae94571b61f758f51f8c4-Julia-Lackner.png" style="width: 100%; height: 100%; object-fit: cover;" alt="Julia Lackner">
         </div>
-        <a href="https://recurly.registration.goldcast.io/webinar/b8baa0d2-157a-4225-ad2a-fe4087f988c6" target="_blank" style="background-color: #008CFF; color: #FFFFFF !important; text-decoration: none !important; font-weight: 600; font-size: 13px; padding: 8px 14px; border-radius: 6px; display: inline-block;">Sign up</a>
+        <a href="https://recurly.registration.goldcast.io/webinar/e7fca4b1-542d-4573-b5ef-d837f081871e" target="_blank" style="background-color: #008CFF; color: #FFFFFF !important; text-decoration: none !important; font-weight: 600; font-size: 13px; padding: 8px 14px; border-radius: 6px; display: inline-block;">Sign up</a>
       </div>
     </div>
 
