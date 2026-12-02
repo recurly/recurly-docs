@@ -266,7 +266,7 @@ a.rc-task.rc-active:hover { border-bottom-color:var(--poppy) !important; }
           <h4>$100 Navigate gift basket</h4>
         </div>
       </div>
-      <div class="rc-gift-note"><strong>How you earn it:</strong> Every task lists its points on its page. Bonus points are added after we verify them.</div>
+      <div class="rc-gift-note"><strong>How you earn it:</strong> Every task lists its points on its page. Complete the tasks, submit the form, rack up the points.</div>
     </div>
 
     <!-- CALENDAR -->
