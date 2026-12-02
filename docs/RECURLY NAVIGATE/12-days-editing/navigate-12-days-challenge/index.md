@@ -241,7 +241,7 @@ a.rc-task.rc-active:hover { border-bottom-color:var(--poppy) !important; }
     <div class="rc-notice rc-rise-3">
       <div class="rc-notice-title"><i class="fa-solid fa-circle-info"></i> Good to know</div>
       <ul>
-        <li><strong>Work at your own pace.</strong> Complete tasks any time while the challenge is open, through 11:59 PM CT on December 18. But beware! Some tasks are time-sensitive.</li>
+        <li><strong>Work at your own pace.</strong> Complete tasks any time while the challenge is open, through 11:59 PM CT on December 18. But stay sharp! Some tasks are time-sensitive.</li>
         <li><strong>Check your inbox.</strong> Your daily email includes a link to the new task and your personal point total.</li>
         <li><strong>See where you stand.</strong> The highest points earned by a single participant will be updated here every day.</li>
         <li><strong>Winners will be announced on December 23.</strong></li>
