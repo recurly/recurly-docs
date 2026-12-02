@@ -273,7 +273,7 @@ a.rc-task.rc-active:hover { border-bottom-color:var(--poppy) !important; }
     <div class="rc-section-head rc-rise-4"><i class="fa-solid fa-calendar-days"></i><h2>The 12 days</h2></div>
     <div class="rc-grid rc-rise-4">
 
-      <a href="https://docs.recurly.com/recurly-subscriptions/docs/navigate-12-days-challenge-day-1" class="rc-task rc-locked">
+      <a href="https://docs.recurly.com/recurly-subscriptions/docs/navigate-12-days-challenge-day-1" class="rc-task rc-active">
         <div class="rc-task-top"><span class="rc-pill rc-c-red"><i class="fa-solid fa-tree"></i> Day 1</span><span class="rc-pts">15 pts</span></div>
         <div class="rc-date">Thursday, Dec 3</div>
         <h4>Defending your workshop</h4>
