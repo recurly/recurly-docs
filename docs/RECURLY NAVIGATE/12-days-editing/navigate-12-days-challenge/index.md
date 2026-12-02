@@ -233,7 +233,7 @@ a.rc-task.rc-active:hover { border-bottom-color:var(--poppy) !important; }
     <!-- HOW IT WORKS -->
     <div class="rc-how rc-rise-3">
       <div><b>01</b><strong>Open today's task</strong><span>A new task opens at 8:00 AM CT on each weekday.</span></div>
-      <div><b>02</b><strong>Complete the activity</strong><span>Follow the steps on the page, then submit any form or screenshot it asks for.</span></div>
+      <div><b>02</b><strong>Complete the activity</strong><span>Read each task and complete the steps to earn points.</span></div>
       <div><b>03</b><strong>Earn your points</strong><span>Points go toward your total. Some tasks include bonus points.</span></div>
     </div>
 
