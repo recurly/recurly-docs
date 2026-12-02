@@ -180,7 +180,8 @@ body { background: #ffffff !important; }
       <div class="rc-points-main">
         <div class="rc-points-num">15 pts</div>
         <div class="rc-points-label">Register to earn</div>
-        <p class="rc-points-text">Register below to earn 15 points. If you attend, you'll earn an extra 50. If you are already registered and are participating in this challenge, no worries! We'll add add your points to your total and update you tomorrow. Just remember to attend or watch on-demand for +50 bonus points.</p>
+        <p class="rc-points-text">Register below to earn 15 points instantly. If you attend or watch the session on-demand, you'll earn an extra 50.</p>
+<p><strong>If you are already registered</strong> no worries! We'll add add your points to your total. You'll receive your updated score in tomorrow's email.</p>
       </div>
       <div class="rc-points-perks">
         <span class="rc-perk rc-perk-pts"><i class="fa-solid fa-circle-check"></i> 15 pts for registering</span>
