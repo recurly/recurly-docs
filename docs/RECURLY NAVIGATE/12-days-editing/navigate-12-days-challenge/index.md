@@ -253,7 +253,7 @@ a.rc-task.rc-active:hover { border-bottom-color:var(--poppy) !important; }
     <div class="rc-gift rc-rise-3">
       <div class="rc-gift-main">
         <div class="rc-gift-rank">1st place · Grand prize</div>
-        <h3>Your choice of reward</h3>
+        <h3>Recurly Engage package</h3>
         <p>A 6-month Recurly Engage trial with 10 hours of professional services. An alternative prize will be offered if Engage isn't on your holiday wish list. Not sure about Engage? <a href="https://recurly.com/product/engage/" target="_blank" rel="noopener noreferrer">Learn more about it</a>.</p>
       </div>
       <div class="rc-gift-side">
