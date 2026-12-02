@@ -271,10 +271,10 @@ body { background: #ffffff !important; }
       <div class="rc-points-main">
         <div class="rc-points-num">25 pts</div>
         <div class="rc-points-label">Confirm to earn</div>
-        <p class="rc-points-text">Visit the Recurly G2 review page, then confirm your visit with the form below to earn 25 points. Easy as trimming the tree!</p>
+        <p class="rc-points-text">Visit the Recurly G2 review page, submit your review, then confirm your submission with the form below to earn 25 points. Easy as trimming the tree!</p>
       </div>
       <div class="rc-points-perks">
-        <span class="rc-perk rc-perk-pts"><i class="fa-solid fa-circle-check"></i> 25 pts for confirming your visit</span>
+        <span class="rc-perk rc-perk-pts"><i class="fa-solid fa-circle-check"></i> 25 pts for confirming your review submission</span>
         <span class="rc-perk rc-perk-gift"><i class="fa-solid fa-gift"></i> + $25 gift card for completing the survey</span>
 
       </div>
