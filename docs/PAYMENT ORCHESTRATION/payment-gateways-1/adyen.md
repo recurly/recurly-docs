@@ -603,6 +603,7 @@ The initial subscription payment uses iDEAL | Wero; all subsequent recurring pay
 ### Restrictions and guidelines
 
 - Free trials via iDEAL | Wero are not permitted due to inherent iDEAL constraints — use SEPA Direct Debit for free trial offers
+- iDeal | Wero cannot be used for zero dollar billing info updates. Updating billing info requires a charge, so inline purchase is recommended so the SEPA token can be obtained.
 - iDEAL | Wero cannot be used for subscriptions with a deferred start date
 - Chargebacks cannot be managed through iDEAL | Wero
 - Recurly's Checkout and Hosted Payment Pages do not support iDEAL | Wero
