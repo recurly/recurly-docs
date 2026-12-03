@@ -1,5 +1,5 @@
 ---
-title: 'LOCKED PAGE TEMPLATE: KEEP PRIVATE'
+title: Oops! Still locked.
 deprecated: false
 hidden: true
 metadata:
