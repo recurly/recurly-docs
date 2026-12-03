@@ -132,17 +132,9 @@ body { background: #ffffff !important; }
 
       <div><span class="rc-hero-pill"><i class="fa-solid fa-tree"></i> Sleigh your success</span></div>
       <h1>Oops! This task is still locked</h1>
-      <p>Good things come to those who wait. Your next task isn't open yet, but it's on its way.</p>
-      <div class="rc-hero-meta">Opens Friday, December 18, 2026 at 8:00 AM CT</div>
+      <p>Good things come to those who wait. We'll send you an email at 10 am CT the day these points are available to earn!</p>
+     
       <div class="rc-frost rc-frost-bottom"></div>
-    </div>
-
-    <!-- LOCKED CARD -->
-    <div class="rc-locked-card rc-rise-2">
-      <div class="rc-lock-icon"><i class="fa-solid fa-lock"></i></div>
-      <h2>This task opens soon</h2>
-      <p>It will open on <strong>Friday, December 18, 2026</strong> at <strong>8:00 AM CT</strong>. We'll send you an email as soon as it's ready, so keep an eye on your inbox.</p>
-      <span class="rc-unlock-pill"><i class="fa-solid fa-envelope"></i> We'll email you when it opens</span>
     </div>
 
     <!-- LARGE CTA -->
