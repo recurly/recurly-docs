@@ -313,7 +313,7 @@ body { background: #ffffff !important; }
     <div class="rc-lp-nav">
       <a href="https://docs.recurly.com/recurly-subscriptions/docs/navigate-12-days-challenge-day-2" class="rc-btn-prev">← Day 2</a>
       <span class="rc-lp-nav-indicator">Day 3 of 12</span>
-      <a href="https://docs.recurly.com/recurly-subscriptions/docs/navigate-12-days-challenge-day-4" class="rc-btn-next">Go to Day 4 →</a>
+      <a href="https://docs.recurly.com/recurly-subscriptions/docs/12-days-challenge-locked" class="rc-btn-next">LOCKED</a>
     </div>
 
     <div class="rc-back-center">
