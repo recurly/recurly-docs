@@ -33,6 +33,7 @@ metadata:
 
 <ul class="rp-list">
   <li>Cash App doesn't return an <code>action_result</code> — you can ignore <code>paymentMethod.handleAction</code> for Cash App.</li>
+  <li>iDeal does not return an <code>action_result</code> on the subscriptions endpoint. It is recommended to use the purchase endpoint instead. If you wish to use the subscriptions endpoint for iDeal, you must query on the pending transaction to get the <code>action_result</code> to complete the iDeal redirect.
 </ul>
 
 # Definition
