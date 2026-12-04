@@ -1,10 +1,10 @@
 ---
 title: December 08, 2026 - Recurly Subscription Management
 author: Jenn Schnoes
-hidden: true
+hidden: false
 published_at: '2026-12-04T22:51:05.227Z'
 ---
-**December 8th&#x20;**&#x62;rings expanded currency support and several important gateway bug fixes. Adyen merchants can now process in ten additional currencies, including three-decimal currency support for Middle Eastern and North African currencies such as the Kuwaiti Dinar, Bahraini Dinar, and Omani Rial — configuration updates are required on both Recurly and Adyen to utilize these currencies. Checkout.com and Nuvei also receive a behind-the-scenes 3DS improvement in preparation for future American Express certification, though Amex support is not yet live and will be announced separately.
+**December 8th&#x20;**&#x62;rings expanded currency support and several important gateway bug fixes. Adyen merchants can now process in ten additional currencies, including three-decimal currency support for Middle Eastern and North African currencies such as the Kuwaiti Dinar, Bahraini Dinar, and Omani Rial — configuration updates are required on both Recurly and Adyen to utilize these currencies. Checkout.com and Nuvei also received a behind-the-scenes 3DS improvement in preparation for future American Express certification, though Amex support is not yet live and will be announced separately.
 
 On the bug fix side, a Checkout.com Google Pay error affecting transactions where a PAN was passed instead of a DPAN has been resolved, and Braintree PayPal Token handling for return customers has been fixed. Additionally, EBANX UPI verification status updates will now be processed correctly — all behind-the-scenes with no integration changes required.
 
