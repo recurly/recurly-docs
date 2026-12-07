@@ -69,7 +69,7 @@ When a credit card is set to expire before an upcoming billing cycle, Recurly te
 <Callout icon="far fa-circle-info" theme="info">
   ### Discover limitation
 
-  Due to Discover Brand regulations, this feature will only take action on Visa, Mastercard, and American Express brand cards.
+  Due to Discover Brand regulations, this feature will only take action on Visa, Mastercard, and American Express brand cards. Recurly recommends using Account Updater to ensure Discover brand cards receive timely expiration date updates for recurring subscriptions.
 </Callout>
 
 ## Setup
