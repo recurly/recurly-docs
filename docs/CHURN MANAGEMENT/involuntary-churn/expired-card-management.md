@@ -66,6 +66,12 @@ next:
 
 When a credit card is set to expire before an upcoming billing cycle, Recurly temporarily extends the expiration date on file. This reduces the likelihood of hard declines at renewal and gives subscribers a window to update their card before any service interruption.
 
+<Callout icon="far fa-circle-info" theme="info">
+  ### Disover limitation
+
+  Due to Discover Brand regulations, this feature will only take action on Visa, Mastercard, and American Express brand cards.
+</Callout>
+
 ## Setup
 
 No setup required. Expired Card Management applies automatically to all accounts once your site is in production.
@@ -107,5 +113,3 @@ No setup required. Expired Card Management applies automatically to all accounts
 <Accordion title="Can I measure the revenue recovered through Expired Card Management?">
   Yes. The Recovered Revenue dashboard in Analytics shows recovery rates and the revenue preserved through both expired card management and retry logic, giving you a clear view of the feature's impact.
 </Accordion>
-
-<br />
