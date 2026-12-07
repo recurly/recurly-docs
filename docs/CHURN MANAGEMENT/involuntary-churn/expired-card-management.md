@@ -67,7 +67,7 @@ next:
 When a credit card is set to expire before an upcoming billing cycle, Recurly temporarily extends the expiration date on file. This reduces the likelihood of hard declines at renewal and gives subscribers a window to update their card before any service interruption.
 
 <Callout icon="far fa-circle-info" theme="info">
-  ### Disover limitation
+  ### Discover limitation
 
   Due to Discover Brand regulations, this feature will only take action on Visa, Mastercard, and American Express brand cards.
 </Callout>
