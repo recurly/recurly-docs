@@ -222,7 +222,7 @@ a.rc-task.rc-active:hover { border-bottom-color:var(--poppy) !important; }
       </div>
       <div class="rc-stat">
         <!-- UPDATE DAILY: change the 0 below before each new email goes out -->
-        <div class="rc-stat-num rc-poppy"><span id="rc-high-score">40</span></div>
+        <div class="rc-stat-num rc-poppy"><span id="rc-high-score">60</span></div>
         <div>
           <div class="rc-stat-label">Highest points total</div>
           <div class="rc-stat-sub">Updated daily</div>
