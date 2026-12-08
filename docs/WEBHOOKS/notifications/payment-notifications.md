@@ -120,7 +120,7 @@ Sent when an ACH or PayPal eCheck payment moves from the scheduled state to the 
 
 ## Successful payment
 
-Sent when a payment is successfully approved, or updated in certain cases (GoCardless and Ebanx).
+Sent when a payment is successfully approved, or updated in certain cases (GoCardless and Ebanx). This may also emit when an asynchronously approved refund has its status updated. Upon querying, in a refund case, the action will be `refund`.
 
 ```json
 {
@@ -269,7 +269,7 @@ Sent when a payment attempt is declined by the payment gateway.
 
 ## Successful refund
 
-Sent when you refund an amount through the API or admin interface. Failed refund attempts do not generate a notification.
+Sent when you refund an amount through the API or admin interface. Failed refund attempts and asynchronously approved refunds do not generate a notification. For async refund approvals, look for Successful payment notifications with an action of `refund`.
 
 ```json
 {
