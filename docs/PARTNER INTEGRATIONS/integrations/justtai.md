@@ -82,14 +82,10 @@ Once the feature has been enabled, the Justt.ai integration follows a five-step 
   </div>
   <div class="rp-step">
     <div class="rp-step-num">3</div>
-    <div><h4>Configure your webhook URL in Justt</h4><p>Recurly provides a merchant-specific webhook URL formatted as <code>https://callbacks.recurly.com/justt/YOUR_SUBDOMAIN</code>. Enter this URL in Justt's webhook settings.</p></div>
-  </div>
-  <div class="rp-step">
-    <div class="rp-step-num">4</div>
     <div><h4>Enter your Justt Merchant ID in Recurly</h4><p>In the Recurly UI, navigate to <strong>Integrations &gt; Justt.ai</strong> and enter your Justt Merchant ID. This links incoming webhooks to your site.</p></div>
   </div>
   <div class="rp-step">
-    <div class="rp-step-num">5</div>
+    <div class="rp-step-num">4</div>
     <div><h4>Configure your chargeback actions</h4><p>In the Recurly UI, navigate to <a href="https://docs.recurly.com/recurly-subscriptions/docs/invoice-settings" target="_blank">Configuration &gt; Invoice Templates &gt; Invoice Settings</a> and choose what Recurly should do when it receives a chargeback event.</p></div>
   </div>
 </div>
@@ -186,5 +182,3 @@ You can disable the Justt integration at any time from the Justt integration pag
 <Accordion title="What's the difference between the 'Created' date and the 'Posting date' on the chargeback index?">
   The "Created" date reflects when Recurly received and recorded the chargeback event. The "Posting date" is the date the chargeback was formally reported to Justt by the card network — this comes directly from Justt's webhook payload and may be earlier than the created date in Recurly.
 </Accordion>
-
-<br />
