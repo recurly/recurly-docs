@@ -267,8 +267,7 @@ body { background: #ffffff !important; }
       <div class="rc-video-embed">
         <div class="rc-video-placeholder">
           <i class="fa-solid fa-circle-play"></i>
-          <strong>CSM video coming soon</strong>
-          <span>The thank-you video will appear here.</span>
+          <iframe src="https://share.synthesia.io/embeds/videos/611c4616-52dc-4881-acbe-95b2f8685562" loading="lazy" title="A thank-you message from Recurly CSMs" allowfullscreen allow="encrypted-media; fullscreen; microphone; screen-wake-lock;"></iframe>
         </div>
         <!--
           When the video is ready, replace the rc-video-placeholder div above with:
