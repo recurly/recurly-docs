@@ -274,8 +274,8 @@ body { background: #ffffff !important; }
     <div class="rc-section-head rc-rise-3"><i class="fa-solid fa-clipboard-list"></i><h2>Your task</h2></div>
     <div class="rc-story-card rc-rise-3">
       <span class="rc-eyebrow">Spread the joy</span>
-      <h3>What brings you joy working with your CSM?</h3>
-      <p>Your CSM is in your corner every step of the way. Let them know what that means to you.</p>
+      <h3>What brings you joy working with Navigate and/or your CSM?</h3>
+      <p>Your CSM and digital customer success program are in your corner every step of the way. Let them know what that means to you.</p>
       <ul class="rc-checks">
         <li><i class="fa-solid fa-circle-check"></i><span><strong>Option 1, a quote (20 pts):</strong> Complete the sentence "One thing I love about my Recurly CSM or Navigate is ______."</span></li>
         <li><i class="fa-solid fa-circle-check"></i><span><strong>Option 2, a video (50 pts):</strong> Record a short video answering "What I love most about my Recurly Customer Success Manager or Navigate is..." Your video is shared with our customer success team as a message from you.</span></li>
