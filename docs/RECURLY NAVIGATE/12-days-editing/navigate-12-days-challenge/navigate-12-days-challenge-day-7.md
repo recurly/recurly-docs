@@ -258,7 +258,7 @@ body { background: #ffffff !important; }
     </div>
 
     <!-- VIDEO -->
-    <div class="rc-section-head rc-rise-3"><i class="fa-solid fa-heart"></i><h2>A thank-you from your CSMs</h2></div>
+    <div class="rc-section-head rc-rise-3"><i class="fa-solid fa-heart"></i><h2>A thank-you from Navigate and your Customer Success team</h2></div>
     <div class="rc-video-card rc-rise-3">
       <div class="rc-video-header">
         <h4>A message from your CSMs</h4>
@@ -267,13 +267,9 @@ body { background: #ffffff !important; }
       <div class="rc-video-embed">
           <iframe src="https://share.synthesia.io/embeds/videos/611c4616-52dc-4881-acbe-95b2f8685562" loading="lazy" title="A thank-you message from Recurly CSMs" allowfullscreen allow="encrypted-media; fullscreen; microphone; screen-wake-lock;"></iframe>
         </div>
-        <!--
-          When the video is ready, replace the rc-video-placeholder div above with:
-          <iframe src="https://share.synthesia.io/embeds/videos/611c4616-52dc-4881-acbe-95b2f8685562" loading="lazy" title="A thank-you message from Recurly CSMs" allowfullscreen allow="encrypted-media; fullscreen; microphone; screen-wake-lock;"></iframe>
-        -->
-      </div>
       <div class="rc-video-caption">Thank you for being part of the Recurly community. Watch the full message, then share what you love.</div>
     </div>
+</div></div>
 
     <!-- TASK -->
     <div class="rc-section-head rc-rise-3"><i class="fa-solid fa-clipboard-list"></i><h2>Your task</h2></div>
