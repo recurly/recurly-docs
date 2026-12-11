@@ -1,7 +1,7 @@
 ---
 title: December 15, 2026 - Recurly Subscription Management
 author: Eric Ghazal
-hidden: true
+hidden: false
 published_at: '2026-12-11T16:02:54.913Z'
 ---
 **December 15th&#x20;**&#x62;rings a mix of compliance updates, bug fixes, and gateway improvements across the platform.
