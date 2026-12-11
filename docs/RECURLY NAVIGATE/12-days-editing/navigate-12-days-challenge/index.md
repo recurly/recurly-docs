@@ -222,7 +222,7 @@ a.rc-task.rc-active:hover { border-bottom-color:var(--poppy) !important; }
       </div>
       <div class="rc-stat">
         <!-- UPDATE DAILY: change the 0 below before each new email goes out -->
-        <div class="rc-stat-num rc-poppy"><span id="rc-high-score">120</span></div>
+        <div class="rc-stat-num rc-poppy"><span id="rc-high-score">170</span></div>
         <div>
           <div class="rc-stat-label">Highest points total</div>
           <div class="rc-stat-sub">Updated daily</div>
@@ -316,7 +316,7 @@ a.rc-task.rc-active:hover { border-bottom-color:var(--poppy) !important; }
         <div class="rc-foot"><span class="rc-when-locked"><i class="fa-solid fa-lock"></i> Unlocks Dec 10 at 8:00 AM CT</span><span class="rc-when-active">Start task →</span></div>
       </a>
 
-      <a href="https://docs.recurly.com/recurly-subscriptions/docs/navigate-12-days-challenge-day-7" class="rc-task rc-locked">
+      <a href="https://docs.recurly.com/recurly-subscriptions/docs/navigate-12-days-challenge-day-7" class="rc-task rc-active">
         <div class="rc-task-top"><span class="rc-pill rc-c-blue"><i class="fa-solid fa-heart"></i> Day 7</span><span class="rc-pts">20 pts</span></div>
         <div class="rc-date">Friday, Dec 11</div>
         <h4>Spread the joy</h4>
