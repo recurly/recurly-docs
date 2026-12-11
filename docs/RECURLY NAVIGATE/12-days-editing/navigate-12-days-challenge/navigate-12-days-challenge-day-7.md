@@ -265,8 +265,6 @@ body { background: #ffffff !important; }
         <span>Watch first</span>
       </div>
       <div class="rc-video-embed">
-        <div class="rc-video-placeholder">
-          <i class="fa-solid fa-circle-play"></i>
           <iframe src="https://share.synthesia.io/embeds/videos/611c4616-52dc-4881-acbe-95b2f8685562" loading="lazy" title="A thank-you message from Recurly CSMs" allowfullscreen allow="encrypted-media; fullscreen; microphone; screen-wake-lock;"></iframe>
         </div>
         <!--
