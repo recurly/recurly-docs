@@ -265,11 +265,10 @@ body { background: #ffffff !important; }
         <span>Watch first</span>
       </div>
       <div class="rc-video-embed">
-          <iframe src="https://share.synthesia.io/embeds/videos/611c4616-52dc-4881-acbe-95b2f8685562" loading="lazy" title="A thank-you message from Recurly CSMs" allowfullscreen allow="encrypted-media; fullscreen; microphone; screen-wake-lock;"></iframe>
-        </div>
+        <iframe src="https://share.synthesia.io/embeds/videos/611c4616-52dc-4881-acbe-95b2f8685562" loading="lazy" title="A thank-you message from Recurly CSMs" allowfullscreen allow="encrypted-media; fullscreen; microphone; screen-wake-lock;"></iframe>
+      </div>
       <div class="rc-video-caption">Thank you for being part of the Recurly community. Watch the full message, then share what you love.</div>
     </div>
-</div></div>
 
     <!-- TASK -->
     <div class="rc-section-head rc-rise-3"><i class="fa-solid fa-clipboard-list"></i><h2>Your task</h2></div>
