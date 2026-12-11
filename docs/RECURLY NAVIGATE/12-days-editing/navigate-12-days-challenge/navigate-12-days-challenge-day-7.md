@@ -248,7 +248,7 @@ body { background: #ffffff !important; }
       <div class="rc-points-main">
         <div class="rc-points-num">Up to 70 pts</div>
         <div class="rc-points-label">Earn for this task</div>
-        <p class="rc-points-text">Submit a quote, video, or both! A quote alone earns 20 points, a video alone earns 50 points, and a quote plus a video earns 70 points.</p>
+        <p class="rc-points-text">Watch the video, then submit a quote, video, or both! A quote alone earns 20 points, a video alone earns 50 points, and a quote plus a video earns 70 points.</p>
       </div>
       <div class="rc-points-perks">
         <span class="rc-perk rc-perk-pts"><i class="fa-solid fa-circle-check"></i> Quote only: 20 pts</span>
