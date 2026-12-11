@@ -272,7 +272,7 @@ body { background: #ffffff !important; }
         </div>
         <!--
           When the video is ready, replace the rc-video-placeholder div above with:
-          <iframe src="YOUR_VIDEO_EMBED_URL" loading="lazy" title="A thank-you message from Recurly CSMs" allowfullscreen allow="encrypted-media; fullscreen; microphone; screen-wake-lock;"></iframe>
+          <iframe src="https://share.synthesia.io/embeds/videos/611c4616-52dc-4881-acbe-95b2f8685562" loading="lazy" title="A thank-you message from Recurly CSMs" allowfullscreen allow="encrypted-media; fullscreen; microphone; screen-wake-lock;"></iframe>
         -->
       </div>
       <div class="rc-video-caption">Thank you for being part of the Recurly community. Watch the full message, then share what you love.</div>
