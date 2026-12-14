@@ -53,7 +53,7 @@ next:
 
 # Definition
 
-<div class="rp-definition">Direct Debit retries automatically re-attempts ACH, BACS, BECS, and SEPA payments that fail due to insufficient funds. Recurly schedules a retry 24 hours after the failure notification and allows up to two retries per invoice, in compliance with NACHA, SEPA, and EU/AU bank debit regulations. Retries are triggered by specific failure codes (SEPA: AM04 and MS03; ACH: R01). For more on the underlying payment methods, see: <a href="https://docs.recurly.com/docs/sepa-direct-debit#/" target="_blank">SEPA</a>, <a href="https://docs.recurly.com/docs/ach-bank-payments#/" target="_blank">ACH</a>, <a href="https://docs.recurly.com/docs/bacs#/" target="_blank">BACS</a>, <a href="https://docs.recurly.com/docs/becs#/" target="_blank">BECS</a>.</div>
+<div class="rp-definition">Direct Debit retries automatically re-attempts ACH, BACS, BECS, and SEPA payments that fail due to insufficient funds. Recurly schedules a retry 24 hours after the failure notification and allows up to two retries per invoice, in compliance with NACHA, SEPA, and EU/AU bank debit regulations. Retries are triggered by specific failure codes, specifically SEPA: AM04 and MS03; ACH: R01; BACS: ARUDD Reason Code 0 ("Refer to Payer"); and BECS: Return Code 6. For more on the underlying payment methods, see: <a href="https://docs.recurly.com/docs/sepa-direct-debit#/" target="_blank">SEPA</a>, <a href="https://docs.recurly.com/docs/ach-bank-payments#/" target="_blank">ACH</a>, <a href="https://docs.recurly.com/docs/bacs#/" target="_blank">BACS</a>, <a href="https://docs.recurly.com/docs/becs#/" target="_blank">BECS</a>.</div>
 
 # Key benefits
 
@@ -151,5 +151,3 @@ When Direct Debit retries are turned off:
 <Accordion title="Do I need AutoRescue or Success+ to use this feature?">
   No. Recurly's Direct Debit retries are independent of gateway retry services. In fact, gateway-level retry services (Adyen's Auto Rescue, GoCardless Success+) must be disabled to avoid double-charging customers when this feature is enabled.
 </Accordion>
-
-<br />
