@@ -284,7 +284,7 @@ body { background: #ffffff !important; }
         <p>You'll find the answers here.</p>
       </div>
       <div class="rc-hint-links">
-        <a href="https://docs.recurly.com/recurly-subscriptions/docs/coupons#coupon-redemption" class="rc-btn-path" target="_blank" rel="noopener">Explore the path <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <a href="https://docs.recurly.com/recurly-subscriptions/docs/coupons#coupon-redemption" class="rc-btn-path" target="_blank" rel="noopener">Explore the Doc <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
         <a href="https://support.recurly.com/hc/en-us/articles/360026895151-What-Is-the-Difference-Between-a-Coupon-Name-and-a-Coupon-Code" class="rc-btn-ghost" target="_blank" rel="noopener">Read the support article <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
       </div>
     </div>
