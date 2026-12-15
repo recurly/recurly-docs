@@ -32,7 +32,8 @@ next:
 <ul class="rp-list">
   <li>A WorldPay eCommerce (formerly Vantiv) merchant account.</li>
   <li>WorldPay's approval for Recurly to connect to your account — you must request this from WorldPay before setup.</li>
-  <li>If you plan to use WorldPay's Automatic Account Updater, confirm configuration settings with your WorldPay account manager before enabling it in Recurly.</li>
+  <li>If you plan to use WorldPay's Automatic Account Updater, confirm configuration settings with your WorldPay account manager before enabling it in Recurly. Note: This is only supported in the older version of Vantiv on Recurly.</li>
+  <li>If you plan on using WorldPay Vantiv and you have an existing Vantiv gateway, you will need to request WorldPay allow your credentials to access V12+ versions of Vantiv before migrating to the newer version of Vantiv now WorldPay.</li>
 </ul>
 
 ### Limitations
@@ -42,6 +43,8 @@ next:
   <li>Fraud filtering and automatic account updater features depend on your individual gateway settings and guidance from your WorldPay account manager.</li>
   <li>Check <a href="http://support.worldpay.com/support/kb/gg/billdesk/content/prohibitedmerchantcategories.htm" target="_blank">WorldPay's prohibited business types</a> to confirm your business qualifies.</li>
 <li>We do not support India e-mandates on WorldPay/Vantiv. For information on support for RBI mandates, see our <a href="/recurly-subscriptions/docs/rbi-regulations-update">RBI documentation</a>.</li>
+<li>The older version of Vantiv does not support 3DS. Use the newer version if you require 3DS support.</li>
+<li>The newer version of Vantiv, named 'Vantiv Now WorldPay', does not support inline Account Updater. You will need to enable Account Updater directly in Payment Settings.</li>
 </ul>
 
 # Definition
@@ -70,6 +73,7 @@ next:
 
 Recurly supports Account Updater across all gateways. Optionally, you can also enable WorldPay's specialized Automatic Account Updater in your Recurly gateway settings. When enabled, Recurly makes an additional transaction attempt after a hard decline to obtain any card updates available through WorldPay.
 
+**NOTE:&#x20;**&#x54;his feature is only supported on the older instance of Vantiv in Recurly's implementation.
 
 <Image src="https://files.readme.io/faa14a7-image.png" align="center" width="75%" border={true} />
 
