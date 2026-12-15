@@ -60,6 +60,7 @@ next:
   <tr><td>Supported payment types</td><td>Credit card, Apple Pay</td></tr>
   <tr><td>Supported card brands</td><td>Visa, Mastercard, Amex, Discover, Union Pay, JCB, Diners Club</td></tr>
   <tr><td>Gateway-specific 3DS2 supported</td><td>No</td></tr>
+  <tr><td>Unified 3DS2 supported</td><td>Yes, on the newer version</td></tr>
   <tr><td>Card on file supported</td><td>Yes</td></tr>
   <tr><td>Regions</td><td>US and Canada</td></tr>
   <tr><td>Currencies</td><td><a href="https://docs.recurly.com/docs/currency-support-by-gateway" target="_blank">See all available</a></td></tr>
