@@ -15405,6 +15405,19 @@ components:
             automatically renew its term at renewal. If `auto_renew` is `false`,
             then a subscription will expire at the end of its term. `auto_renew`
             can be overridden on the subscription record itself.
+        billing_timing:
+          title: Billing timing
+          default: advance
+          description: >-
+            Whether subscriptions on this plan are invoiced at the start of each
+            billing period (`advance`, the default) or at the end of each
+            billing period (`arrears`), for the period just consumed. Creating a
+            plan with `arrears` requires the Billing in Arrears feature. Billing
+            timing is set at plan creation and cannot be changed afterward.
+          type: string
+          enum:
+            - advance
+            - arrears
         custom_fields:
           $ref: '#/components/schemas/CustomFields'
         avalara_transaction_type:
