@@ -119,7 +119,7 @@ Recurly can be configured to take the following actions when a chargeback disput
 <table class="rp-gw-table">
   <tr class="rp-thead-row"><td>Action</td><td>What Recurly does</td></tr>
   <tr><td>Create a refund</td><td>Recurly issues a refund invoice against the original transaction.</td></tr>
-  <tr><td>Expire the subscription</td><td>Recurly immediately expires the associated subscription.</td></tr>
+  <tr><td>Expire the subscription</td><td>Recurly immediately expires the associated subscription and issues a refund.</td></tr>
   <tr><td>Manually process chargebacks</td><td>Recurly sends a webhook notification only — no automatic action is taken.</td></tr>
 </table>
 
