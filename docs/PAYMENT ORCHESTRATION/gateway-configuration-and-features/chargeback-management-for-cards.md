@@ -40,6 +40,10 @@ next:
 
 Additional gateways will be supported in the future.
 
+More gateways are supported through our Justt Integration. If you are using Chargeback management through Justt, please see these docs instead:&#x20;
+
+* [Justt Integration for Chargebacks](https://docs.recurly.com/recurly-subscriptions/docs/justtai)
+
 # Recurly chargeback process
 
 <div class="rp-steps">
@@ -148,6 +152,3 @@ For gateway-specific code documentation:
 
 
 <Image src="https://files.readme.io/e9acffbb0f13b82929d43f981f8d65a12bddf59b6fe1b91e760d7b7335be2653-Stripe_Reason_Code_-_Visa_Chargeback.png" align="center" width="75%" border={true} />
-
-
-<br />
