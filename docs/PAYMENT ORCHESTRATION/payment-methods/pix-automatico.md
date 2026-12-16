@@ -1,16 +1,16 @@
 ---
-title: Pix Automático
+title: Pix and Pix Automático
 excerpt: >-
-  Accept Pix Automático payments on Recurly via Ebanx for recurring subscription
-  sign-ups in Brazil — with QR code–based enrollment, automatic retries, and
-  bank app cancellation support.
+  Accept Pix or Pix Automático payments on Recurly via Ebanx for recurring
+  subscription sign-ups or line item purchases in Brazil — with QR code–based
+  enrollment, automatic retries, and bank app cancellation support.
 deprecated: false
 hidden: false
 metadata:
   robots: index
 ---
 <div class="rp-page">
-  <div class="rp-overview">Pix Automático is Brazil's recurring payment feature within the PIX instant payment network, enabling automatic, scheduled debits from customers' bank accounts. Recurly supports Pix Automático via Ebanx for subscription sign-ups — one-time transactions are not supported.</div>
+  <div class="rp-overview">Pix and Pix Automático are Brazil's recurring and one-time payment features within the PIX instant payment network, enabling automatic, scheduled debits from customers' bank accounts and instant one time purchases. Recurly supports Pix Automático via Ebanx for subscription sign-ups and one-time transactions via Pix.</div>
   <div class="rp-plan"><i class="fa-solid fa-key" aria-hidden="true"></i> Available on all Recurly plans</div>
   <div class="rp-toc">
     <a class="rp-toc-pill" href="#definition"><span class="rp-toc-num">1</span>Definition</a>
