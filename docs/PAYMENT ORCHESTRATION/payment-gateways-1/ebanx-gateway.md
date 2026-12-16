@@ -3,7 +3,8 @@ title: Ebanx (APAC and LATAM)
 excerpt: >-
   Connect Ebanx to Recurly to process Credit Cards in LATAM, UPI AutoPay, Pix
   Automatico, and Mercado Pago subscription payments across India, Brazil, and
-  Latin America.
+  Latin America. The gateway also supports UPI, Pix, and Mercado Pago in LATAM
+  for one time customer-initiated purchases.
 deprecated: false
 hidden: false
 metadata:
@@ -23,7 +24,7 @@ next:
   description: ''
 ---
 <div class="rp-page">
-  <div class="rp-overview">Ebanx is a payment management platform focused on emerging markets in India and Latin America. Integrating it with Recurly lets you process recurring subscription payments via UPI AutoPay (India), Pix Automatico (Brazil), and Mercado Pago (Brazil, Mexico, Chile, Uruguay, and Argentina), and Credit Cards in supported Latin American countries. An existing Ebanx relationship is required to enable this integration.</div>
+  <div class="rp-overview">Ebanx is a payment management platform focused on emerging markets in India and Latin America. Integrating it with Recurly lets you process recurring subscription payments via UPI AutoPay (India), Pix Automatico (Brazil), and Mercado Pago (Brazil, Mexico, Chile, Uruguay, and Argentina), as well as certain Latin American APMs for One Time Use and Credit Cards in supported Latin American countries. An existing Ebanx relationship is required to enable this integration.</div>
   <div class="rp-plan"><i class="fa-solid fa-key" aria-hidden="true"></i> Available on all Recurly plans</div>
   <div class="rp-toc">
     <a class="rp-toc-pill" href="#definition"><span class="rp-toc-num">1</span>Definition</a>
@@ -38,15 +39,15 @@ next:
 ### Limitations
 
 <ul class="rp-list">
-  <li><strong>Credit cards outside of LATAM not supported</strong> — card payments for customers outside of supported countries is not supported and will result in declines. If you require processing support for cards outside of supported countries, please reach out to your Recurly contacts.</li>
- <li><strong>If you are processing cards in Argentina</strong> -- You must have your own account with Avalara or Vertex to handle Argintinian tax management.
+  <li><strong>Credit cards outside of LATAM is not supported</strong> — card payments for customers outside of supported countries is not supported and will result in declines / errors. If you require processing support for cards outside of supported countries, please reach out to your Recurly contacts.</li>
+ <li><strong>If you are processing cards in Argentina</strong> -- You must have your own account with Avalara or Vertex to handle Argintinian tax management.</li>
   <li><strong>UPI mandate migration not supported</strong> — Customer mandates on another platform cannot be migrated to Recurly. Customers must cancel existing mandates and resubscribe. Enrollments are tightly coupled with the acquiring partner, merchant, and consumer — when the acquiring partner changes during a migration, re-enrollment is required per RBI and NPCI rules.</li>
-<li>We do not support India e-mandates or tokens on Ebanx when using cards. For information on support for RBI mandates, see our <a href="/recurly-subscriptions/docs/rbi-regulations-update">RBI documentation</a>.</li>
+<li>We do not support India e-mandates or tokens on Ebanx when using Cards. For information on support for RBI mandates, see our <a href="/recurly-subscriptions/docs/rbi-regulations-update">RBI documentation</a>.</li>
   <li><strong>UPI transaction limit</strong> — RBI mandates limit individual transactions to 15,000 INR without a consumer two-factor flow. This 2FA is handled by the customer's bank UPI app and is not customizable. Plans, or the combined amount of plans sent in the same purchase signup request, should be at or below 15,000 INR to avoid renewal rejections. See <a href="/docs/upi-autopay#/" target="_blank">UPI AutoPay</a> documentation for details.</li>
-  <li><strong>UPI billing info updates not supported</strong> — If a customer needs to update their VPA or bank account, they must cancel their existing mandate/subscription and re-subscribe.</li>
-  <li><strong>No ad-hoc or one-time purchases</strong> — Customer-initiated one-time purchases and merchant-initiated force collections are not supported.</li>
-  <li><strong>Recurly.js not supported for certain APMs</strong> — UPI AutoPay and Pix Automatico require direct API integration. Recurly.js is not supported for these payment methods.</li>
-  <li><strong>Refunds must be full amount</strong> — Partial refunds are not supported through Ebanx.</li>
+  <li><strong>UPI billing info updates not supported</strong> — If a customer needs to update their payment method to something new, they must cancel their existing mandate/subscription and re-subscribe or handle payment method updates within their banking app.</li>
+  <li><strong>Ad-hoc / One Time purchases do not store billing info</strong> — Customer-initiated one-time purchases are available through UPI, Pix, and Mercdo Pago, but these APMs are ephemeral in nature, meaning there is no information stored in Recurly. As such, they are not available for one-click purchases for customers or MIT use cases, such as force collection. Customers must enter the purchase flow for every line item purchase.</li>
+  <li><strong>Recurly.js not supported for certain APMs</strong> — UPI for one time purchases, UPI AutoPay, Pix for One time purchases, and Pix Automatico require direct API integration. Recurly.js is not supported for these payment methods.</li>
+  <li><strong>Refunds must be full amount in certain cases</strong> — Partial refunds are not supported through Ebanx on all APMs.</li>
   <li><strong>Chargebacks not reflected</strong> — Chargebacks are not currently supported or reflected in Recurly.</li>
   <li>See individual payment method pages for additional limitations.</li>
 </ul>
@@ -55,18 +56,20 @@ next:
 
 <div class="rp-definition">Ebanx is a full-service payment management platform built for emerging markets in India and Latin America. It supports subscription mandate enrollment, recurring transactions, and refunds for UPI AutoPay, Pix Automatico, and Mercado Pago. You'll need an existing Ebanx relationship and a valid Integration Key to connect Ebanx with Recurly.</div>
 
+<div class="rp-definition">Beyond subscription behavior, Recurly also supports the one-time purchase versions of LATAM and Indian APMs including UPI, Pix, and Mercado Pago. These APMs are ephemeral in nature and do not store billing info for future usage.</div>
+
 # Key details
 
 <table class="rp-gw-table">
   <tr class="rp-thead-row"><td>Feature</td><td>Details</td></tr>
   <tr><td>Services that work with Recurly</td><td>Payment processing, subscriptions, <a href="/docs/expire-subscription#/auto-cancellation-of-a-subscription" target="_blank">automatic subscription cancellation</a></td></tr>
-  <tr><td>Supported operations</td><td>Subscription mandate enrollment, recurring transactions, refunds</td></tr>
-  <tr><td>Supported payment types</td><td><a href="/docs/credit-cards">Credit Cards</a>, <a href="/docs/upi-autopay#/" target="_blank">UPI AutoPay</a>, <a href="/docs/pix-automatico#/" target="_blank">Pix Automatico</a>, <a href="/docs/mercadopago#/" target="_blank">Mercado Pago</a></td></tr>
+  <tr><td>Supported operations</td><td>Subscription mandate enrollment, recurring transactions, One time purchases (UPI, Pix, Mercado Pago, and Cards) , Authorize and Capture (cards only), voids (on cards), refunds</td></tr>
+  <tr><td>Supported payment types</td><td><a href="/docs/credit-cards">Credit Cards</a>, <a href="/docs/upi-autopay#/" target="_blank">UPI and UPI AutoPay</a>, <a href="/docs/pix-automatico#/" target="_blank">Pix and Pix Automatico</a>, <a href="/docs/mercadopago#/" target="_blank">Mercado Pago and Mercado Pago Connect</a></td></tr>
   <tr><td>Supported card brands</td><td>Visa, MasterCard, Discover, American Express, and Ebanx-supported regional brands.</td></tr>
   <tr><td>Gateway-specific 3DS2 supported</td><td>Yes</td></tr>
   <tr><td>Card on file supported</td><td>Yes</td></tr>
-  <tr><td>Regions</td><td>UPI AutoPay: India. Pix Automatico and Mercado Pago: Brazil. Mercado Pago: Mexico, Chile, Uruguay, and Argentina. Credit Cards: Argentina, Brazil (credit only), Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, Dominican Republic, Guatemala, Mexico, Panama, Paraguay, Peru, and Uruguay.</td></tr>
-  <tr><td>Currencies</td><td>INR (UPI only), BRL (Cards, Pix Automatico, and Mercado Pago), ARS, CLP, MXN, UYU (Cards and Mercado Pago only), EUR (cards only), PEN (cards only), and COP (cards only).</td></tr>
+  <tr><td>Regions</td><td>UPI and UPI AutoPay: India. Pix, Pix Automatico, Mercado Pago, and Mercado Pago Connect: Brazil. Mercado Pago: Mexico, Chile, Uruguay, and Argentina. Credit Cards: Argentina, Brazil (credit only), Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, Dominican Republic, Guatemala, Mexico, Panama, Paraguay, Peru, and Uruguay.</td></tr>
+  <tr><td>Currencies</td><td>INR (UPI only), BRL (Cards, Pix /Pix Automatico, and Mercado Pago/ MP Connect), ARS, CLP, MXN, UYU (Cards and Mercado Pago only), EUR (cards only), PEN (cards only), and COP (cards only).</td></tr>
   <tr><td>Additional feature support</td><td>Cross-border and local settlement, Card network routing (for regional card brands), and specialized tax handling.</td></tr>
 </table>
 
@@ -75,9 +78,9 @@ next:
 Refer to the individual payment method guides for implementation details:
 
 - <a href="/docs/latam-credit-card-integration-guide" target="_blank">LATAM Card integration guide</a>
-- <a href="/docs/upi-autopay-integration-guide#/" target="_blank">UPI AutoPay integration guide</a>
-- <a href="/docs/pix-automatico-integration-guide#" target="_blank">Pix Automatico integration guide</a>
-- <a href="/docs/mercado-pago-integration-guide" target="_blank">Mercado Pago integration guide</a>
+- <a href="/docs/upi-autopay-integration-guide#/" target="_blank">UPI and UPI AutoPay integration guide</a>
+- <a href="/docs/pix-automatico-integration-guide#" target="_blank">Pix and Pix Automatico integration guide</a>
+- <a href="/docs/mercado-pago-integration-guide" target="_blank">Mercado Pago and MP Connect integration guide</a>
 
 **Please Note:&#x20;**&#x49;t is highly recommended to subscribe to [Ebanx's status page](https://status.ebanx.com/) for updates on scheduled maintenance alerts to avoid unexpected downtime for payment processing.
 
@@ -94,7 +97,7 @@ Ebanx requires specific fields for proper subscription and transaction handling.
 
 ***
 
-### UPI AutoPay
+### UPI / UPI AutoPay
 
 - VPA (UPI AutoPay) via PGR array. For QR / App Intent flows, send Payment Type and Authentication Type and omit the VPA.
 - Customer email address
@@ -109,7 +112,7 @@ Ebanx requires specific fields for proper subscription and transaction handling.
 
 ***
 
-### Pix Automatico and Mercado Pago
+### Pix, Pix Automatico, Mercado Pago, and Mercado Pago (MP) Connect
 
 - Customer name
 - Customer billing address
@@ -139,6 +142,14 @@ Ebanx APMs (UPI, Mercado Pago, and Pix Automatico) use subscription-level mandat
 
 - Customers cancelling or pausing mandates in their banking app are handled automatically.
 - Pausing and resuming subscriptions via a banking app is currently supported with UPI only.
+
+## One Time Customer Initiated Payments
+
+Pix, Mercado Pago, and UPI in their one-time form are all ephemeral in nature and do not store billing info or tokens inside Recurly. The customer must enter checkout and authenticate through the chosen APMs method (QR code, App Link, etc.) for every line item purchase. The Mandate on file, if they have a subscription, cannot be substituted for one-click checkout use cases. Finally, the payment methods cannot be used together on the same transaction.&#x20;
+
+If a customer does not already have billing information of another type on file, such as a customer who only makes line item purchases, you will see their Account has no stored billing info, but maintains a transaction log. This is expected.
+
+See each individual payment method's Integration guide for more details.
 
 # Configuring Ebanx in Recurly
 
