@@ -328,7 +328,7 @@ For <a href="https://docs.recurly.com/docs/upi-autopay#/" target="_blank">UPI Au
 The following are not supported across Ebanx APMs payment methods. These limitations do not include credit card processing.
 
 - Certain payment methods do not support separate Verification, Auth and Capture. This behavior is limited to card-based payments only.
-- Subscription upgrades via APMs — mandate amounts and frequency are controlled by the customer's banking app; changes in Recurly can cause declines
+- Subscription upgrades via APMs — mandate amounts and frequency are controlled by the customer's banking app; changes in Recurly can cause declines.
 - Excluding credit cards, trials without payment data on file is not supported
 - Non-Net-0 terms — Ebanx APMs must be charged on the specific day noted in the mandate; terms above Net-0 can cause failures
 - One-time transactions — Ebanx payment methods support renewals only
