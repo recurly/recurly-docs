@@ -1,16 +1,16 @@
 ---
-title: UPI AutoPay
+title: UPI and UPI AutoPay
 excerpt: >-
-  Accept UPI AutoPay recurring payments on Recurly via Ebanx for Indian
-  merchants — with mandate setup, QR code and App Intent authentication, and
-  webhook-driven subscription lifecycle management.
+  Accept UPI AutoPay recurring payments or UPI one time charges on Recurly via
+  Ebanx for Indian merchants — with mandate setup, QR code and App Intent
+  authentication, and webhook-driven subscription lifecycle management.
 deprecated: false
 hidden: false
 metadata:
   robots: index
 ---
 <div class="rp-page">
-  <div class="rp-overview">UPI AutoPay enables recurring subscription payments from Indian bank accounts via the UPI network. Customers authorize a mandate through their UPI app using VPA, QR code, or App Intent authentication. Recurly manages the mandate lifecycle via Ebanx, with all transactions beginning asynchronously in a scheduled state until customer confirmation.</div>
+  <div class="rp-overview">UPI AutoPay enables recurring subscription payments from Indian bank accounts via the UPI network. UPI also supports one time charges via QR and App Links for ecommerce support. For Renewals, Customers authorize a mandate through their UPI app using VPA, QR code, or App Intent authentication. Recurly manages the mandate lifecycle via Ebanx, with all transactions beginning asynchronously in a scheduled state until customer confirmation.</div>
   <div class="rp-plan"><i class="fa-solid fa-key" aria-hidden="true"></i> Available on all Recurly plans</div>
   <div class="rp-toc">
     <a class="rp-toc-pill" href="#definition"><span class="rp-toc-num">1</span>Definition</a>
@@ -29,7 +29,7 @@ metadata:
 
 # Definition
 
-<div class="rp-definition">UPI (Unified Payments Interface) is India's real-time payment system that consolidates multiple bank accounts into a single mobile app interface. UPI AutoPay extends this to support compliant recurring payments — enabling subscription billing, bill payments, and memberships directly from a customer's bank account. Customers authorize a mandate via their UPI app; the mandate governs the amount, frequency, and expiration of recurring charges. Recurly integrates UPI AutoPay through Ebanx. See the <a href="https://docs.recurly.com/recurly-subscriptions/docs/upi-autopay-integration-guide#/" target="_blank">UPI AutoPay Integration Guide</a> to get started.</div>
+<div class="rp-definition">UPI (Unified Payments Interface) is India's real-time payment system that consolidates multiple bank accounts into a single mobile app interface. UPI AutoPay extends this to support compliant recurring payments — enabling subscription billing, bill payments, and memberships directly from a customer's bank account. Customers authorize a mandate via their UPI app; the mandate governs the amount, frequency, and expiration of recurring charges. Recurly integrates UPI and UPI AutoPay through Ebanx. See the <a href="https://docs.recurly.com/recurly-subscriptions/docs/upi-autopay-integration-guide#/" target="_blank">UPI and UPI AutoPay Integration Guide</a> to get started.</div>
 
 # Key details
 
@@ -40,6 +40,8 @@ metadata:
 **Subscription plans** — Combine Recurly's subscription management with Ebanx to offer UPI AutoPay for recurring billing in India.
 
 **Trial subscriptions** — Let customers authorize their enrollment and complete a free trial period before their first charge.
+
+**One Time charges&#x20;**— Customers can make one time line item purchases using UPI by authenticating with their bank via QR code or App Links.
 
 </div>
 
@@ -62,14 +64,18 @@ A **Virtual Payment Address (VPA)** — for example, `payer@bankname` — unique
 
 Multiple consumer UPI apps exist — including Google Pay, Amazon Pay, Paytm, and WhatsApp Pay — each with its own handle format (the `@bankname` portion of a VPA). See <a href="https://www.npci.org.in/what-we-do/upi/3rd-party-apps" target="_blank">NPCI's third-party UPI apps</a> for the full list. Each bank maintains its own consumer-facing UPI flow, which is not customizable by merchants.
 
-## UPI AutoPay limitations
+### Ephemeral APMs&#x20;
 
-UPI AutoPay is designed specifically for subscriptions and does not support many standard Recurly features available with credit cards.
+When using UPI as a one time payment method, the APM is known as an ephemeral method, meaning there is no billing info to store, by design. When using UPI for one time charges, the customer must enter the flow and authenticate with QR code or App Links every time they make a purchase. One-click checkout using 'on-file' behavior is not supported.
+
+## UPI and UPI AutoPay limitations
+
+UPI and UPI AutoPay are designed specifically for ecommerce and subscriptions respectively and do not support many standard Recurly features available with credit cards. UPI supports ecommerce, one time charges submitted by the customer, and UPI AutoPay supports subscriptions. They do not combine.
 
 <ul class="rp-list">
-  <li>One-time transactions, force collections, and purchases are not supported.</li>
+  <li>Merchant initiated one-time transactions and force collections are not supported.</li>
   <li>Forced trial conversions are not supported — mandate creation and pre-notification requirements prevent early conversion. Upgrades that create an immediate charge are also not supported.</li>
-  <li>Creating subscriptions through the Recurly Admin UI is not recommended — UPI requires a customer to be in session to confirm the subscription.</li>
+  <li>Creating subscriptions or one time charges / invoices through the Recurly Admin UI is not recommended and is not supported by the payment method itself — UPI requires a customer to be in session and authenticate through their banking app to confirm the subscription.</li>
   <li>When using QR Code or App Intent authentication, billing info is not stored in Recurly — updates must be made in the UPI app directly. If a customer changes their bank or has a major financial change, they must resubscribe.</li>
   <li>Renewal date changes are not supported after enrollment — UPI mandates are strict about the charge date. Modifying the renewal date after signup causes declines. Calendar billing and aggregation features are not supported.</li>
   <li>UPI Checkout and Hosted Payment Pages are not currently supported.</li>
@@ -132,6 +138,11 @@ Use the **subscription** or **purchase** endpoints to create UPI AutoPay subscri
 
 - **VPA** — Provide the VPA in Recurly's `payment_gateway_references` object with `upi_vpa` as the reference type.
 - **QR / App Intent** — Provide `type: upi-autopay` and the `authentication_method`. See the <a href="https://docs.recurly.com/recurly-subscriptions/docs/upi-autopay-integration-guide" target="_blank">developer guide</a> for authentication method details.
+
+## Creating one time charges&#x20;
+
+* **QR / App Intent** — Provide `type: upi-autopay` and the `authentication_method`. See the <a href="https://docs.recurly.com/recurly-subscriptions/docs/upi-autopay-integration-guide" target="_blank">developer guide</a> for authentication method details.
+* **Store Billing Info Parameter&#x20;**— Provide `store_billing_info` parameter, set to `false` to make line item charges using UPI. You can not omit this parameter when using this APM in line item charges. When set to false, subscriptions cannot be part of the payload.
 
 ## Billing information updates
 
@@ -265,5 +276,3 @@ Listen for the following Recurly webhooks to stay in sync with customer-driven c
 <Accordion title="I updated my customer's VPA on an existing subscription but the original bank account was charged. How do I fix this?">
   Billing info updates are not supported with UPI AutoPay. Cancel the current subscription and have your customer resubscribe with their new VPA to create a new mandate.
 </Accordion>
-
-<br />
