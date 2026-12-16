@@ -321,7 +321,7 @@ For <a href="https://docs.recurly.com/docs/upi-autopay#/" target="_blank">UPI Au
 - Non-trial subscriptions
 - Ramp (the mandate, where applicable, will use your highest ramp amount)
 - Standard (weekly, monthly, etc) with fixed amounts
-- **Note:&#x20;**&#x4B;eep in mind that Pix Automatico leverages strict guidelines on subscription timing. You must offer one or more of the following cadences: Weekly, Monthly, Quartlerly, Bi-Annually (every 6 months), or Yearly. Any other cadence will be rejected.
+- **Note:&#x20;**&#x4B;eep in mind that Pix Automatico leverages strict guidelines on subscription timing. You must offer one or more of the following cadences: Weekly, Monthly, Quarterly, Bi-Annually (every 6 months), or Yearly. Any other cadence will be rejected.
 
 ## Features not supported with Ebanx
 
