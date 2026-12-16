@@ -168,7 +168,7 @@ a.rc-task.rc-active:hover { border-color:var(--poppy); box-shadow:0 6px 22px rgb
 .rc-locked .rc-bonus i { color:#A09E96 !important; }
 
 /* Restore card bottom borders (overrides the global link reset) */
-a.rc-task { border-bottom:1px solid var(--lightgray) !important; }
+.rc-guide a.rc-task { border-bottom:1px solid var(--lightgray) !important; }
 a.rc-task.rc-locked { border-bottom:1px dashed #C8CCD0 !important; }
 a.rc-task.rc-active:hover { border-bottom-color:var(--poppy) !important; }
 
