@@ -329,8 +329,8 @@ The following are not supported across Ebanx APMs payment methods. These limitat
 
 - Certain payment methods do not support separate Verification, Auth and Capture. This behavior is limited to card-based payments only.
 - Subscription upgrades via APMs — mandate amounts and frequency are controlled by the customer's banking app; changes in Recurly can cause declines.
-- Excluding credit cards, trials without payment data on file is not supported
-- Non-Net-0 terms — Ebanx APMs must be charged on the specific day noted in the mandate; terms above Net-0 can cause failures
+- Excluding credit cards, trials without payment data on file is not supported.
+- Non-Net-0 terms — Ebanx APMs must be charged on the specific day noted in the mandate; terms above Net-0 can cause failures.
 - One-time transactions — Ebanx payment methods support renewals only
 - Account hierarchy — mandates associated with a parent or child account won't apply to recurring subscriptions
 - Aggregated or calendar invoicing — combining existing subscriptions is against mandate regulations in India and LATAM banking institutions
