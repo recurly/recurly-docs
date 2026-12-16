@@ -1,5 +1,5 @@
 ---
-title: Mercado Pago
+title: Mercado Pago and Mercado Pago Connect
 excerpt: >-
   Accept Mercado Pago payments on Recurly via Ebanx for subscription sign-ups in
   Brazil, Argentina, Chile, Mexico, and Uruguay — with automatic retries and
