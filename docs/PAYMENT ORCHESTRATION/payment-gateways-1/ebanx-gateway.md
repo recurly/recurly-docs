@@ -361,3 +361,7 @@ The following are not supported across Ebanx APMs payment methods. These limitat
 <Accordion title="I'm getting an Authentication Failure, but my API key is correct. Why?">
   Check two things. First, verify your settlement model is correct — cross-border and local settlement accounts are on different gateway-level environments, so a valid API key sent to the wrong environment will return an Authentication error. Second, confirm whether your key is a sandbox or production key. Production keys in Recurly's sandbox or development mode sites will also trigger this error. Use sandbox keys for development mode, and production keys for sandbox or production sites.
 </Accordion>
+
+<Accordion title="My customer made a line item purchase, but I don't see their billing info stored. Why?">
+  If they used an alternative payment method, such as UPI, Mercado Pago, or Pix to make their one-time purchase, these APMs do not offer a storage model such as a token or reference to charge in the future. These are ephemeral APMs, and the customer must re-enter checkout and authenticate for every purchase.&#x20;
+</Accordion>
