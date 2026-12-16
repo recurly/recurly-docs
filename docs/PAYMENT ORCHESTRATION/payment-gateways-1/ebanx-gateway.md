@@ -189,7 +189,7 @@ See each individual payment method's Integration guide for more details.
 
 ## Step 3: Set your payment methods
 
-Under **Alternative Payment Methods**, enable **UPI AutoPay**, **Pix Automatico**, and/or **Mercado Pago** as applicable. For Card payments, choose your applicable brands you wish to support.
+Under **Alternative Payment Methods**, enable **UPI AutoPay**, **Pix Automatico**, and/or **Mercado Pago** as applicable. For Card payments, choose your applicable brands you wish to support. If you're using One time variants UPI, Pix, and Mercado Pago, there is no need to enable additional behaviors. They are bundled with their recurring counterparts.
 
 ![](https://files.readme.io/c93f891f762c9ee33bba73c2d1b59cb0c42ef6fb56927a617028cf69bf2c8f42-Screenshot_2026-09-29_at_4.43.50_PM.png)
 
@@ -199,11 +199,10 @@ Under **Alternative Payment Methods**, enable **UPI AutoPay**, **Pix Automatico*
 
 Enable the correct currencies for each payment method:
 
-- **UPI AutoPay** — INR only
-- **Pix Automatico** — BRL only
-- **Mercado Pago** — BRL, ARS, CLP, MXN, or UYU
+- **UPI and UPI AutoPay** — INR only
+- **Pix and Pix Automatico** — BRL only
+- **Mercado Pago** **and Mercado Pago Connect** — BRL, ARS, CLP, MXN, or UYU
 - **Cards&#x20;**— USD, BRL, ARS, EUR, COP, CLP, MXN, or UYU
-
 
 <Image src="https://files.readme.io/600a44b64c656f8fb619fb5a108bebe409720b3abd690b8b63a28a12d81e103c-Screenshot_2026-09-29_at_4.44.51_PM.png" align="center" width="75%" border={true} />
 
@@ -308,7 +307,7 @@ For EU-hosted Recurly sites, use:
 
 ## Retries and dunning
 
-Retries are supported for UPI AutoPay, Pix Automatico, and Mercado Pago when your dunning settings are **not** configured to expire subscriptions immediately. See the <a href="https://docs.recurly.com/recurly-subscriptions/docs/static-retries#/" target="_blank">Static Retries documentation</a> and each individual payment method's page for method-specific retry behavior.
+Retries are supported for UPI AutoPay, Pix Automatico, and Mercado Pago Connect when your dunning settings are **not** configured to expire subscriptions immediately. See the <a href="https://docs.recurly.com/recurly-subscriptions/docs/static-retries#/" target="_blank">Static Retries documentation</a> and each individual payment method's page for method-specific retry behavior.
 
 Card-based payment methods follow our normal retry behavior including Standard or Intelligent retries for merchants who use this enhanced feature.
 
@@ -320,7 +319,9 @@ For <a href="https://docs.recurly.com/docs/upi-autopay#/" target="_blank">UPI Au
 
 - Trial subscriptions with payment data on file
 - Non-trial subscriptions
-- Renewals
+- Ramp (the mandate, where applicable, will use your highest ramp amount)
+- Standard (weekly, monthly, etc) with fixed amounts
+- **Note:&#x20;**&#x4B;eep in mind that Pix Automatico leverages strict guidelines on subscription timing. You must offer one or more of the following cadences: Weekly, Monthly, Quartlerly, Bi-Annually (every 6 months), or Yearly. Any other cadence will be rejected.
 
 ## Features not supported with Ebanx
 
