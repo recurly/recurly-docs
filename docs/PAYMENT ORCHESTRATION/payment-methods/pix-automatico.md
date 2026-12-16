@@ -24,6 +24,7 @@ metadata:
 <ul class="rp-list">
   <li>An <a href="https://docs.recurly.com/recurly-subscriptions/docs/ebanx-gateway#/" target="_blank">Ebanx</a> gateway connection.</li>
   <li>Ability to work with APIs and render QR codes — Base64 encoding knowledge is required.</li>
+  <li>If you are using the one time Pix variant, have Recurly Support enable access to the Feature Flag: Enable store_billing_info on purchase requests.</li>
   <li>BRL currency support on your site.</li>
 </ul>
 
@@ -31,7 +32,7 @@ metadata:
 
 <ul class="rp-list">
   <li>BRL is the only supported currency.</li>
-  <li>One-time transactions and force collections are not supported — only subscription sign-ups and automatic renewals.</li>
+  <li>Merchant Initiated One-time transactions and force collections are not supported — only subscription sign-ups, automatic renewals on Pix Automatico, and One time Customer Initiated charges on Pix. Pix does not store billing info by design, so customers making one time purchases cannot use billing info to reference stored details.</li>
   <li><strong>Renewal date must remain fixed</strong> — Flexible schedules, net terms, and renewal date modifications are not supported. PIX requires the renewal date to stay consistent with the original sign-up, with no more than one successful transaction per billing period. Changing renewal dates without a new sign-up will cause renewals to fail.</li>
   <li><strong>No manual or forced trial conversion</strong> — PIX requires a static start date for the first renewal based on plan data. Conversion attempts before this date will fail.</li>
   <li><strong>Supported billing frequencies</strong> — PIX subscriptions must use one of: Weekly, Monthly, Quarterly, Half-yearly, or Yearly — or their equivalent day-based values (7 days, 30 days, every 4 weeks, every 3 months, every 180 days, etc.). Schedules outside this pattern return a validation error and the sign-up will fail.</li>
@@ -43,6 +44,8 @@ metadata:
 
 <div class="rp-definition">Pix Automático is a recurring payment feature within Brazil's PIX instant payment system. It allows customers to authorize automatic, scheduled payments from their bank accounts for subscriptions without needing to act manually on each renewal — functioning like a direct debit but processed through PIX's instant network. Signup requires rendering an on-page QR code using a Base64 value returned in the initial API response.</div>
 
+<div class="rp-definition">Pix, in comparison, is Brazil's instant payment system for easy one time ecommerce purchases. It allows customers to authorize instant payments from their bank accounts for ecommerce purchases processed through PIX's instant network. Pix line item charges require authentication via QR code for every purchase.</div>
+
 # Key details
 
 <div class="rp-card">
@@ -53,13 +56,17 @@ metadata:
 
 **QR code enrollment** — Customers authorize the recurring mandate by scanning a QR code at checkout, completing enrollment through their banking app on mobile or desktop.
 
+**One-Time purchases&#x20;**— Pix supports instant bank payments for line item charges. Customers must enter checkout flow for every purchases when using Pix so they can authenticate via QR code. One-click, "on-file" Pix is not supported.
+
 </div>
 
 ## Supported features
 
-- **Subscription sign-ups** — Customers authorize subscriptions via QR code. One-time transactions are not supported.
+- **Subscription sign-ups** — Customers authorize subscriptions via QR code.
   - **Journey 2** is supported for trial subscriptions.
   - **Journey 3** is supported for subscriptions with an immediate payment amount due.
+- **One Time purchases --&#x20;**&#x43;ustomers authorize one time payments via QR code.
+  - **Journey 4** is supported only for one time payments. We do not support booking / post-subscription offers.&#x20;
 - **Mobile and desktop support** — Supports transaction flows on both mobile and desktop.
 - **Compliant retries** — Retries occur automatically within the current billing period, per PIX requirements. See the <a href="https://docs.recurly.com/recurly-subscriptions/docs/static-retries#/specialized-retry-strategies" target="_blank">Static Retries documentation</a> for details. No additional configuration is required.
 
