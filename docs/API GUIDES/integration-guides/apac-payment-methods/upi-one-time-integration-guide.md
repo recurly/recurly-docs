@@ -200,17 +200,12 @@ address.setPostalCode("560041");
 address.setCountry("IN");
 address.setPhone("1234679099");
 
-// 2. Build PaymentGatewayReference (omit for QR or App Intent flows)
-PaymentGatewayReference paymentRef = new PaymentGatewayReference();
-paymentRef.setToken("vpa-value");
-paymentRef.setReferenceType("upi_vpa");
-
 // 3. Build BillingInfo
 BillingInfo billingInfo = new BillingInfo();
 billingInfo.setFirstName("Benjamin");
 billingInfo.setLastName("Du Monde");
-billingInfo.setType("upi-autopay");  // Omit for VPA usage
-billingInfo.setAuthenticationMethod("qr-code");  // qr-code or app-deep-links; omit for VPA usage
+billingInfo.setType("upi-autopay"); 
+billingInfo.setAuthenticationMethod("qr-code");  // qr-code or app-deep-links
 billingInfo.setAddress(address);
 billingInfo.setGatewayCode("gateway-code");
 
