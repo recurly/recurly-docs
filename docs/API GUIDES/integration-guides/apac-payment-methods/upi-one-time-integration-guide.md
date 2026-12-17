@@ -4,7 +4,7 @@ excerpt: >-
   Create one time line item charges via Purchase API using UPI with a QR Code or
   App Links and Ebanx sandbox simulation.
 deprecated: false
-hidden: true
+hidden: false
 metadata:
   title: Recurly | UPI One-time charge Integration Guide
   robots: index
