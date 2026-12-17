@@ -321,5 +321,3 @@ body { background: #ffffff !important; }
   </div>
 </div>
 `}</HTMLBlock>
-
-<CustomerAwardsForm />
