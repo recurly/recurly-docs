@@ -217,7 +217,7 @@ account.setLastName("Du Monde");
 account.setEmail("bdumonde@example.com");
 account.setBillingInfo(billingInfo);
 
-// Line Items
+// 5. Line Items
 AdjustmentPurchase lineItem = new AdjustmentPurchase();
 // <line-item-data>
 purchase.setAdjustments(List.of(lineItem));
