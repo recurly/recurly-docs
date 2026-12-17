@@ -4,7 +4,7 @@ excerpt: >-
   Learn how to use Recurly's Purchases endpoint to process an eCommerce
   transaction without storing the customer's payment details on file.
 deprecated: false
-hidden: true
+hidden: false
 metadata:
   robots: index
 ---
