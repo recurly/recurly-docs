@@ -274,7 +274,7 @@ body { background: #ffffff !important; }
         <h3>Your success deserves a spotlight</h3>
         <p>Just like a star crowns the top of the tree, Recurly merchants are earning their own crowning moments. Merchants on our platform average an 18x return on investment, and more than 130 customers have reached 20x revenue growth.</p>
 <p><strong>Those are numbers worth celebrating!</strong></p>
-        <p>Check out our brand new Customer Awards Program and tell your team's story! The very first award could be yours! <strong>The button is below the form! Fill that out first to confirm your visit, and you'll earn your points!</strong></p>
+        <p>Check out our brand new Customer Awards Program and tell your team's story! The very first award could be yours! <strong>Fill out the form below to confirm your visit, then you'll find a link to the page underneath it.</strong></p>
       </div>
     </div>
 
