@@ -19,6 +19,7 @@ This guide shows you how to use the [Purchase endpoint](https://developers.recur
 * Familiarity with Base64 value rendering
 * An Ebanx gateway account with Pix Automático is enabled
 * The One-time Store Billing Info feature flag is _Enabled_
+* One time charges and subscriptions can not be combined
 
 ***
 
