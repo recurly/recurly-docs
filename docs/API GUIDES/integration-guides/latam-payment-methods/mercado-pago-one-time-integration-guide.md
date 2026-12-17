@@ -2,7 +2,7 @@
 title: Mercado Pago One-time integration guide
 excerpt: Create line item charges via Purchase API using Mercado Pago with Ebanx.
 deprecated: false
-hidden: true
+hidden: false
 metadata:
   robots: index
 ---
