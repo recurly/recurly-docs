@@ -16,10 +16,11 @@ This guide shows you how to use the Purchase endpoint to create new one-time lin
 * Completed the Quickstart Guide
 * Familiarity with Recurly.js
 * An Ebanx gateway account with Mercado Pago enabled
+* The One-time Store Billing Info feature flag is _Enabled_
 
 # Definition
 
-Creating Purchases refers to the process of generating new customer accounts alongside subscriptions in a single, consolidated call to the Recurly Purchase endpoint. This streamlines checkout experiences by bundling all required resources into one request.
+Creating Purchases refers to the process of generating new customer accounts alongside one time invoices in a single, consolidated call to the Recurly Purchase endpoint. This streamlines checkout experiences by bundling all required resources into one request.
 
 ## Creating purchases
 
