@@ -118,7 +118,7 @@ purchase = {
       gateway_code: "gateway-code"
     }
   },
-  subscriptions: [
+  line_items: [
     { plan_code: "coffee-monthly" }
   ]
 }
