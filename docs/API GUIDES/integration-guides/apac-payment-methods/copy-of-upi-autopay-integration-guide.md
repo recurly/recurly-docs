@@ -18,12 +18,13 @@ This guide shows you how to use the [Purchase endpoint](https://developers.recur
 - Familiarity with Recurly’s V3 API, Webhooks, and basic REST concepts
 - [Completed the Quickstart Guide](https://docs.recurly.com/recurly-subscriptions/docs/quick-start-guide#/)
 - An [Ebanx](https://docs.recurly.com/recurly-subscriptions/docs/ebanx-gateway#/) gateway account with [UPI AutoPay](https://docs.recurly.com/recurly-subscriptions/docs/upi-autopay#/) is enabled
+- The One-time Store Billing Info feature flag is _Enabled_
 
 ***
 
 # Definition
 
-**Creating Purchases** refers to the process of generating new customer accounts alongside subscriptions in a single, consolidated call to the Recurly Purchase endpoint. This streamlines checkout experiences by bundling all required resources into one request.
+**Creating Purchases** refers to the process of generating new customer accounts alongside invoices in a single, consolidated call to the Recurly Purchase endpoint. This streamlines checkout experiences by bundling all required resources into one request.
 
 ***
 
@@ -31,44 +32,16 @@ This guide shows you how to use the [Purchase endpoint](https://developers.recur
 
 UPI Supports 3 modes:&#x20;
 
-- VPA (Legacy)&#x20;
 - QR Code&#x20;
 - App Deep Links (Intent)
 
-RBI is moving towards QR Code for Web and App Intent (Deep Links) for mobile usage in the future. It is not recommended to utilize VPA if you are integrating as a new merchant.&#x20;
-
-## Legacy VPA Mode
-
-### Step 1: Generate a UPI AutoPay Payment Request
-
-**Use** a supported client library or our  `payment_gateway_references`  payment object in your API implementation. Our client libraries help you build out our APIs easily and process transactions faster. To specify UPI AutoPay, you will send  set your `reference_type` enum to `upi_vpa`and ensure you are passing the customer's VPA as the `token` value.
-
-See our <Anchor target="_blank" href="https://docs.recurly.com/recurly-subscriptions/docs/upi-autopay#/">UPI AutoPay documentation</Anchor> for details on all required fields.
-
-**Send** a request to the create `purchase` endpoint on Recurly’s API, including:
-
-- **Customer account data** (e.g., code, name, billing info, phone number, email address, VPA)
-- **Subscriptions** (with plan codes)
-- **Customer VPA** (example: customerid\@bankname)
-
-Example payload:
-
-```json
-“billing_info“: {
-“payment_gateway_references“: [
-	{
-	“token”: “upi-vpa-value”,
-	“reference_type“: “upi_vpa“
-	}
-],
-
-```
+RBI is moving towards QR Code for Web and App Intent (Deep Links) for mobile usage in the future. As such, we do not support VPA usage in the One-time charge flow. If you are using VPA in your subscription flow, it is recommended you move to QR and App Links expediently.&#x20;
 
 ## QR Code and App Intent Mode
 
-### Step 1: Generate a UPI AutoPay Payment Request
+### Step 1: Generate a UPI  Payment Request
 
-**Use** a supported client library or our  `type`  and `authentication_method` fields in your API implementation. Our client libraries help you build out our APIs easily and process transactions faster. To specify UPI AutoPay, you will send  set your `type` enum to `upi-autopay` and ensure you are passing the authentication mode as the `authentication_method` value.&#x20;
+**Use** a supported client library or our  `type`  and `authentication_method` fields in your API implementation. Our client libraries help you build out our APIs easily and process transactions faster. To specify UPI for one time charges, you will send  set your `type` enum to `upi-autopay` and ensure you are passing the authentication mode as the `authentication_method` value. You  will also use the `store_billing_info` parameter set to `false`.
 
 Authentication method will have two options:&#x20;
 
@@ -98,6 +71,7 @@ When selecting which mode to use, you will want to identify how your consumer is
       "last_name": "Du Monde",
       "type": "upi-autopay",
       "authentication_method": "qr-code",
+      "store_billing_info": false,
       "address": {
         "street1": "44/1 Bharat Apartment 4C 5th Main Road",
         "city": "Bengaluru",
@@ -109,8 +83,8 @@ When selecting which mode to use, you will want to identify how your consumer is
       "gateway_code": "gateway-code"
     }
   },
-  "subscriptions": [
-    { "plan_code": "coffee-monthly" }
+  "line_items": [
+    { <line-item-data> }
   ]
 }
 ```
