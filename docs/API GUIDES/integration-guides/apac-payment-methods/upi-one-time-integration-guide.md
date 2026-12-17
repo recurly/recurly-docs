@@ -217,15 +217,15 @@ account.setLastName("Du Monde");
 account.setEmail("bdumonde@example.com");
 account.setBillingInfo(billingInfo);
 
-// 5. Build Subscription
-SubscriptionPurchase subscription = new SubscriptionPurchase();
-subscription.setPlanCode("coffee-monthly");
+// Line Items
+AdjustmentPurchase lineItem = new AdjustmentPurchase();
+// <line-item-data>
+purchase.setAdjustments(List.of(lineItem));
 
 // 6. Build and submit Purchase
 Purchase purchase = new Purchase();
 purchase.setCurrency("INR");
 purchase.setAccount(account);
-purchase.setSubscriptions(List.of(subscription));
 
 InvoiceCollection collection = client.createPurchase(purchase);
 ```
