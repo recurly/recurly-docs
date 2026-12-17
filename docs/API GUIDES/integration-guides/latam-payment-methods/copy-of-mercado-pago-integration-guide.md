@@ -1,6 +1,6 @@
 ---
-title: Copy of Mercado Pago integration guide
-excerpt: Create subscriptions via Purchase API using Mercado Pago with Ebanx.
+title: Mercado Pago One-time integration guide
+excerpt: Create line item charges via Purchase API using Mercado Pago with Ebanx.
 deprecated: false
 hidden: true
 metadata:
@@ -8,7 +8,7 @@ metadata:
 ---
 # Overview
 
-This guide shows you how to use the Purchase endpoint to create new subscriptions using the Mercado Pago payment method. We’ll also illustrate how to work with the Ebanx sandbox simulator.
+This guide shows you how to use the Purchase endpoint to create new one-time line item charges using the Mercado Pago payment method. We’ll also illustrate how to work with the Ebanx sandbox simulator.
 
 ## Prerequisites & limitations
 
