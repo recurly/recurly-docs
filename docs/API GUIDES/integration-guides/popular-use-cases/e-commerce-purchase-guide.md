@@ -33,20 +33,21 @@ metadata:
 ### Limitations
 
 <ul class="rp-list">
-  <li>This behavior is currently limited to specific gateway and payment method combinations: GCash when using dLocal (requires non-storage), and credit cards when using Adyen</li>
+  <li>This behavior is currently limited to specific gateway and payment method combinations: GCash when using dLocal (requires non-storage), and credit cards when using Adyen, as well as UPI, Mercado Pago, and Pix on Ebanx.</li>
   <li>For credit card payments on Adyen, all customer-initiated features are supported, including Level 2 and Level 3 processing, dynamic descriptors, Adyen's fraud ID usage, Kount, and 3-D Secure. For specific questions, contact <a href="mailto:support@recurly.com">support@recurly.com</a> or your CSM</li>
-  <li>Purchase and separate authorize-and-capture are supported for cards only. GCash requires the Purchases endpoint only</li>
-  <li>If you have a gateway and payment method combination that isn't listed here, submit a feature request</li>
+  <li>Purchase and separate authorize-and-capture are supported for cards only. GCash, UPI, Pix, and Mercado Pago require the Purchases endpoint only.</li>
+  <li>If you have a gateway and payment method combination that isn't listed here, submit a feature request.</li>
 </ul>
 
 # Definition
 
-<div class="rp-definition">Creating a purchase means generating a new customer account alongside a transaction in a single, consolidated call to the Purchases endpoint — bundling everything a checkout needs into one request. By default, Recurly stores the billing details you provide so they're available for future transactions. Setting <code>store_billing_info</code> to <code>false</code> tells Recurly to process the transaction without keeping that payment method on file.</div>
+<div class="rp-definition">Creating a purchase means generating a new customer account alongside a transaction in a single, consolidated call to the Purchases endpoint — bundling everything a checkout needs into one request. By default, Recurly stores the billing details you provide so they're available for future transactions. Setting <code>store_billing_info</code> to <code>false</code> tells Recurly to process the transaction without keeping that payment method on file. For cards, this is optional; however certain payment methods (APMs) are ephemeral by design and do not offer a billing info storage option.</div>
 
 # Key concepts
 
 - **eCommerce transaction**: An online transaction where the customer is in session in your checkout flow, making a one-time purchase — for physical or digital items, for example — rather than signing up for a subscription.
 - **Billing info and payment method storage**: The ability and practice of storing a payment method instrument on file in Recurly for future use.
+- **Ephemeral APMs:&#x20;**&#x41;lternative payment methods that do not offer or allow billing info storage for one-click or "on-file" checkout flows.
 
 ## Common use cases
 
