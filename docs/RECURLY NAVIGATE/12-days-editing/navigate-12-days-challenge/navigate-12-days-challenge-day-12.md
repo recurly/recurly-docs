@@ -282,7 +282,7 @@ body { background: #ffffff !important; }
 
     <!-- CONFIRM -->
     <div class="rc-section-head rc-rise-4"><i class="fa-solid fa-circle-check"></i><h2>Confirm your visit</h2></div>
-    <p class="rc-form-intro rc-rise-4">Let us know you stopped by the Customer Awards page to add your final 25 points.</p>
+    <p class="rc-form-intro rc-rise-4">Let us know you will stop by the Customer Awards page to add your final 25 points.</p>
     <div class="rc-form-box rc-rise-4">
       <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSd-8_vU--CVYttB3aHr5T6FjKMy5K0lrCn9liaz5MiJg3KJuQ/viewform?embedded=true" width="100%" height="885" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
     </div>
