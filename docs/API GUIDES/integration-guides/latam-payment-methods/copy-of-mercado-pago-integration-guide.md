@@ -26,7 +26,7 @@ Creating Purchases refers to the process of generating new customer accounts alo
 
 ### Step 1: Generate a Mercado Pago Payment Request
 
-Use a supported client library or our type payment field in your front-end code. Our client libraries help you build out our APIs easily and process transactions faster. To specify Mercado Pago, set your `type` enum to `mercadopago` and ensure you are passing the required fields.
+Use a supported client library or our type payment field in your front-end code. Our client libraries help you build out our APIs easily and process transactions faster. To specify Mercado Pago, set your `type` enum to `mercadopago` and ensure you are passing the required fields. You will also be sending the `store_billing_info` parameter set to `false`.
 
 * See our Mercado Pago payment method documentation for details on all required fields.
 * Send a request to the `create_purchase` method on Recurly’s API, including:
