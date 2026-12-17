@@ -6,7 +6,7 @@ excerpt: >-
 deprecated: false
 hidden: true
 metadata:
-  title: Recurly | UPI AutoPay Integration Guide
+  title: Recurly | UPI One-time charge Integration Guide
   robots: index
 ---
 # Overview
