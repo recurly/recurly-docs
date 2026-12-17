@@ -61,12 +61,115 @@ purchase = {
 invoice_collection = @client.create_purchase(body: purchase)
 ```
 ```javascript
+const purchase = {
+  currency: "BRL",
+  account: {
+    code: "bdumonde",
+    first_name: "Benjamin",
+    last_name: "Du Monde",
+    email: "bdumonde@example.com",
+    billing_info: {
+      address: {
+        street1: "Avenida Nipo-brasileira 1007",
+        city: "Braganca Paulista",
+        region: "BR",
+        postal_code: "123456",
+        country: "BR",
+        phone: "1234679099"
+      }
+    },
+    type: "mercadopago"
+  },
+  subscriptions: [
+    { plan_code: "coffee-monthly" }
+  ]
+};
+
+const invoiceCollection = await client.createPurchase({ body: purchase });
 ```
 ```python
+purchase = {
+    "currency": "BRL",
+    "account": {
+        "code": "bdumonde",
+        "first_name": "Benjamin",
+        "last_name": "Du Monde",
+        "email": "bdumonde@example.com",
+        "billing_info": {
+            "address": {
+                "street1": "Avenida Nipo-brasileira 1007",
+                "city": "Braganca Paulista",
+                "region": "BR",
+                "postal_code": "123456",
+                "country": "BR",
+                "phone": "1234679099",
+            },
+        },
+        "type": "mercadopago",
+    },
+    "subscriptions": [
+        {"plan_code": "coffee-monthly"},
+    ],
+}
+
+invoice_collection = client.create_purchase(body=purchase)
 ```
 ```java
+PurchaseCreate purchase = new PurchaseCreate();
+purchase.setCurrency("BRL");
+
+AccountPurchase account = new AccountPurchase();
+account.setCode("bdumonde");
+account.setFirstName("Benjamin");
+account.setLastName("Du Monde");
+account.setEmail("bdumonde@example.com");
+account.setType("mercadopago");
+
+BillingInfoCreate billing = new BillingInfoCreate();
+billing.setStreet1("Avenida Nipo-brasileira 1007");
+billing.setCity("Braganca Paulista");
+billing.setRegion("BR");
+billing.setPostalCode("123456");
+billing.setCountry("BR");
+billing.setPhone("1234679099");
+
+account.setBillingInfo(billing);
+purchase.setAccount(account);
+
+SubscriptionPurchase sub = new SubscriptionPurchase();
+sub.setPlanCode("coffee-monthly");
+purchase.setSubscriptions(List.of(sub));
+
+InvoiceCollection invoiceCollection = client.createPurchase(purchase);
 ```
 ```csharp
+var purchase = new PurchaseCreate
+{
+    Currency = "BRL",
+    Account = new AccountPurchase
+    {
+        Code = "bdumonde",
+        FirstName = "Benjamin",
+        LastName = "Du Monde",
+        Email = "bdumonde@example.com",
+        Type = "mercadopago",
+        BillingInfo = new BillingInfoCreate
+        {
+            Street1 = "Avenida Nipo-brasileira 1007",
+            City = "Braganca Paulista",
+            Region = "BR",
+            PostalCode = "123456",
+            Country = "BR",
+            Phone = "1234679099"
+        }
+    },
+    Subscriptions = new List<SubscriptionPurchase>
+    {
+        new SubscriptionPurchase { PlanCode = "coffee-monthly" }
+    }
+};
+
+InvoiceCollection invoiceCollection = client.CreatePurchase(purchase);
 ```
 
 Tip: Many more parameters are available. See the Create Purchase reference to learn more.
