@@ -17,6 +17,7 @@ This guide shows you how to use the Purchase endpoint to create new one-time lin
 * Familiarity with Recurly.js
 * An Ebanx gateway account with Mercado Pago enabled
 * The One-time Store Billing Info feature flag is _Enabled_
+* One time charges and subscriptions can not be combined
 
 # Definition
 
