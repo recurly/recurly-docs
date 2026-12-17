@@ -88,9 +88,9 @@ metadata:
 Send a request to the create <a href="https://recurly.com/developers/api/v2021-02-25/#operation/create_purchase" target="_blank">Purchases endpoint</a>, including:
 
 <ul class="rp-list">
-  <li>Customer account data (code, name, billing info, phone number, email address, and so on)</li>
+  <li>Customer account data (code, name, billing info, phone number, email address, and so on). See each individual payment method for an exact required fields list.</li>
   <li>Line items (no plan codes)</li>
-  <li>If applicable, the payment method type — unnecessary for cards with Adyen, but GCash requires passing the type field as <code>gcash</code></li>
+  <li>If applicable, the payment method type — unnecessary for cards with Adyen, but individual payment methods may require passing the <code>type</code> field.</li>
   <li>The store billing info indicator set to <code>false</code></li>
 </ul>
 
@@ -153,7 +153,7 @@ Send a request to the create <a href="https://recurly.com/developers/api/v2021-0
   </div>
 </div>
 
-If the purchase fails, you'll receive an error response indicating what went wrong. Credit card purchases return an **Approved** transaction with a **Paid** invoice. If you're using separate authorization and capture, the transaction returns as **Approved** and the invoice remains **Pending**.
+If the purchase fails, you'll receive an error response indicating what went wrong. Credit card purchases return an **Approved** transaction with a **Paid** invoice. If you're using separate authorization and capture, the transaction returns as **Approved** and the invoice remains **Pending**. Each individual payment method may have different response handling mechanisms. See their individual guides for details.
 
 <div class="rp-steps">
   <div class="rp-step">
@@ -173,26 +173,24 @@ If the purchase fails, you'll receive an error response indicating what went wro
   </div>
 </div>
 
-\[TODO: List the specific webhook events this integration should subscribe to]
-
 # Best practices
 
 <ul class="rp-list">
-  <li>Use separate authorization and capture when there's a genuine fulfillment delay — don't capture until goods ship, to avoid refund churn and reduce chargeback exposure</li>
-  <li>Respect authorization validity windows for your card scheme and gateway; don't let a stale authorization expire before capture. As a general rule this ranges from 7 to 30 days, but confirm specifics with your gateway</li>
-  <li>Use 3-D Secure wherever it's required, especially where Strong Customer Authentication (SCA) is mandated. eCommerce transactions on Recurly are customer-initiated, so the usual requirements for strong authorization rates — name, billing info, email, phone, and so on — still apply</li>
-  <li>eCommerce transactions aren't retried automatically on Recurly. Build your checkout so a customer can resubmit if they mistype their information</li>
-  <li>Keep PCI scope minimal where possible by using Recurly.js rather than handling card data on your server</li>
-  <li>Pass the full billing address and CVV wherever your acquirer or card scheme requires it — incomplete data lowers authorization rates</li>
-  <li>Confirm your address and CVV rejection rules are properly configured in Payment Settings</li>
+  <li>Use separate authorization and capture when there's a genuine fulfillment delay — don't capture until goods ship, to avoid refund churn and reduce chargeback exposure.</li>
+  <li>Respect authorization validity windows for your card scheme and gateway; don't let a stale authorization expire before capture or voiding. As a general rule this ranges from 7 to 30 days, but confirm specifics with your gateway</li>
+  <li>Use 3-D Secure wherever it's required, especially in regions where Strong Customer Authentication (SCA) is mandated. eCommerce transactions on Recurly are customer-initiated only, so the usual requirements for strong authorization rates — name, billing info, email, phone, and so on — still apply.</li>
+  <li>eCommerce transactions aren't retried automatically on Recurly. Build your checkout so a customer can resubmit if they mistype their information or their payment is decline.</li>
+  <li>Keep PCI scope minimal where possible by using Recurly.js rather than handling card data within your environment.</li>
+  <li>Pass the full billing address and CVV wherever your acquirer or card scheme requires it — incomplete data lowers authorization rates.</li>
+  <li>Confirm your address and CVV rejection rules are properly configured in Payment Settings or your gateway.</li>
   <li>On Adyen, or when using Kount, set up a custom fraud rule to route these transactions to stricter checks and avoid common eCommerce fraud pitfalls. See <a href="https://docs.recurly.com/recurly-subscriptions/docs/kount" target="_blank">Kount</a> and contact <a href="mailto:support@recurly.com">support@recurly.com</a> about <a href="https://docs.recurly.com/recurly-subscriptions/docs/adyen#revenue-protect-and-protect-premium" target="_blank">Adyen's Revenue Protect custom risk profiles</a></li>
 </ul>
 
 # Error handling and troubleshooting
 
-If a payment method doesn't support one time e-commerce processing, or if your use case doesn't allow non-storage, you will recieve the following error:&#x20;
+If a payment method doesn't support one time e-commerce processing, or if your use case doesn't allow non-storage, you will receive the following error:&#x20;
 
-**Subscription Endpoint** or attempting to set `false` on a purchase payload that contains a plan code.
+**Subscription Endpoint** or attempting to set `false` on a **Purchase** payload that contains a plan code.
 
 ```json Error on Storage State
 {
@@ -248,7 +246,7 @@ If a payment method doesn't support one time e-commerce processing, or if your u
 # Webhooks
 
 * There are no specific webhook configuration steps for this use case. Please see standard webhook configuration, testing, and best practices in our dedicated guide.
-* Standard payment or authorized payment webhooks apply to these transactions.
+* Standard payment, status update, or authorized payment webhooks apply to these transactions.
 
 # Testing your integration
 
