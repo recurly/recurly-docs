@@ -119,7 +119,7 @@ purchase = {
     }
   },
   line_items: [
-    { plan_code: "coffee-monthly" }
+    { <line-item-details> }
   ]
 }
 
