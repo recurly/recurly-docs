@@ -19,6 +19,7 @@ This guide shows you how to use the [Purchase endpoint](https://developers.recur
 - [Completed the Quickstart Guide](https://docs.recurly.com/recurly-subscriptions/docs/quick-start-guide#/)
 - An [Ebanx](https://docs.recurly.com/recurly-subscriptions/docs/ebanx-gateway#/) gateway account with [UPI AutoPay](https://docs.recurly.com/recurly-subscriptions/docs/upi-autopay#/) is enabled
 - The One-time Store Billing Info feature flag is _Enabled_
+- One time charges and subscriptions can not be combined
 
 ***
 
