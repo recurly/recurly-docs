@@ -18,6 +18,7 @@ This guide shows you how to use the [Purchase endpoint](https://developers.recur
 * [Completed the Quickstart Guide](https://docs.recurly.com/recurly-subscriptions/docs/quick-start-guide#/)
 * Familiarity with Base64 value rendering
 * An Ebanx gateway account with Pix Automático is enabled
+* One time charges and subscriptions can not be combined
 
 ***
 
