@@ -1,5 +1,5 @@
 ---
-title: Mercado Pago integration guide
+title: Mercado Pago Connect integration guide
 excerpt: Create subscriptions via Purchase API using Mercado Pago with Ebanx.
 deprecated: false
 hidden: false
