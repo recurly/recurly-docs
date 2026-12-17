@@ -348,7 +348,7 @@ details.rc-quiz-reveal > summary { font-size: .82rem; font-weight: 700; color: v
     <div class="rc-lp-pillar-tag">
       <img src="https://files.readme.io/b6c93b0c856b23bcb18d1c1f5106eb9c83d23d9b505dc37e5ce9ea0d8dcfe89b-Launch-icon-white.png" alt="Launch"> Launch · Integration best practices
     </div>
-      <div class="rc-lp-hero-title"><h1>Integration best practices: Review &amp; resources</h1></div>
+      <div class="rc-lp-hero-title"><h1>Review &amp; resources</h1></div>
       <p>Check what you retained and find every link from the course.</p>
     </div>
 
