@@ -11,7 +11,7 @@ metadata:
 ---
 # Overview
 
-This guide shows you how to use the [Purchase endpoint](https://developers.recurly.com/api/latest/#tag/purchase) to create new invoices for one-time line item charges using the UPI payment method. We’ll also illustrate how to work with the Ebanx sandbox simulator. One Time charges do not support the VPA route.
+This guide shows you how to use the [Purchase endpoint](https://developers.recurly.com/api/latest/#tag/purchase) to create new invoices for one-time line item charges using the UPI payment method. We’ll also illustrate how to work with the Ebanx sandbox simulator. One Time charges will not support the VPA route.
 
 ### Prerequisites & limitations
 
