@@ -16,6 +16,7 @@ This guide shows you how to use the Purchase endpoint to create new subscription
 * Completed the Quickstart Guide
 * Familiarity with Recurly.js
 * An Ebanx gateway account with Mercado Pago enabled
+* One time charges and subscriptions can not be combined
 
 # Definition
 
