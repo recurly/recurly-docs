@@ -1,8 +1,8 @@
 ---
-title: Copy of UPI AutoPay integration guide
+title: UPI one-time charge integration guide
 excerpt: >-
-  Create subscriptions via Purchase API using UPI AutoPay with a VPA, QR Code,
-  or App Links and Ebanx sandbox simulation.
+  Create one time line item charges via Purchase API using UPI with a QR Code or
+  App Links and Ebanx sandbox simulation.
 deprecated: false
 hidden: true
 metadata:
@@ -11,7 +11,7 @@ metadata:
 ---
 # Overview
 
-This guide shows you how to use the [Purchase endpoint](https://developers.recurly.com/api/latest/#tag/purchase) to create new subscriptions using the UPI AutoPay payment method. We’ll also illustrate how to work with the Ebanx sandbox simulator.
+This guide shows you how to use the [Purchase endpoint](https://developers.recurly.com/api/latest/#tag/purchase) to create new invoices for one-time line item charges using the UPI payment method. We’ll also illustrate how to work with the Ebanx sandbox simulator. One Time charges do not support the VPA route.
 
 ### Prerequisites & limitations
 
