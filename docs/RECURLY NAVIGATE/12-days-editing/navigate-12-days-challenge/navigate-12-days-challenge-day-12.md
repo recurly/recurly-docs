@@ -288,7 +288,7 @@ body { background: #ffffff !important; }
     </div>
 
     <div class="rc-cta-wrap rc-rise-3">
-      <a href="https://recurly.com/recurly-customer-awards/" class="rc-btn-path" target="_blank" rel="noopener">Visit the Customer Awards page <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      <a href="https://recurly.com/recurly-customer-awards/?utm_campaign=client+success&utm_medium=email&utm_source=gainsight&utm_content=12-days-challenge&utm_term=tactic-clientsuccess" class="rc-btn-path" target="_blank" rel="noopener">Visit the Customer Awards page <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
       <span class="rc-cta-note">Opens in a new tab</span>
     </div>
 
