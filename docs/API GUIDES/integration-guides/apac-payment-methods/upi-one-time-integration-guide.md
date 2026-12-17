@@ -393,7 +393,7 @@ In **Sandbox**: You will need to load the `return_url` value that represent the 
 
 ## Step 3: Verify and finish
 
-After a successful purchase, you can confirm the details via the Recurly Admin UI or by calling Recurly’s API to list your new account and/or invoice.
+After a successful purchase, you can confirm the details via the Recurly Admin UI or by calling Recurly’s API to list your new account and/or invoice. Keep in mind, UPI one time charges do not store or modify billing info that is already on file. UPI for one time charges is ephemeral by design and cannot be used for one-click "on-file" transactions.&#x20;
 
 ***
 
