@@ -81,7 +81,7 @@ metadata:
 <div class="rp-steps">
   <div class="rp-step">
     <div class="rp-step-num">1</div>
-    <div><h4>Generate an eCommerce request</h4><p>Use a supported client library, or set <code>store_billing_info</code> to <code>false</code> directly in your code, to specify an eCommerce transaction where Recurly should not store the billing information provided.</p></div>
+    <div><h4>Generate an eCommerce request</h4><p>Use a supported client library, or set <code>store_billing_info</code> to <code>false</code> directly in your code, to specify an eCommerce transaction where Recurly should not (or is not able to) store the billing information provided.</p></div>
   </div>
 </div>
 
