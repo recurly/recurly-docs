@@ -29,10 +29,11 @@ Creating Purchases refers to the process of generating new customer accounts alo
 Use a supported client library or our type payment field in your front-end code. Our client libraries help you build out our APIs easily and process transactions faster. To specify Mercado Pago, set your `type` enum to `mercadopago` and ensure you are passing the required fields. You will also be sending the `store_billing_info` parameter set to `false`.
 
 * See our Mercado Pago payment method documentation for details on all required fields.
+* **Store Billing Info&#x20;**&#x70;arameter set to `false` is required for line item charges. Mercado Pago one-time does not store billing info by design as it is an ephemeral APM, so there should be no billing info storage expectation at the end of the transaction. You cannot send subscription plan codes with this payment method.
 * Send a request to the `create_purchase` method on Recurly’s API, including:
   * Customer account data (e.g., code, name, billing info, phone number, email address)
   * Subscriptions (with plan codes)
-  * Type of payment method. In this case, mercadopago.
+  * Type of payment method. In this case, `mercadopago`.
   * Below are example calls in different languages:
 
 ```ruby Ruby
@@ -50,13 +51,13 @@ purchase = {
       region: "BR",
       postal_code: "123456",
       country: "BR",
-      phone: "1234679099"
-			}
+      phone: "1234679099"},
+      store_billing_info: false
     },
     type: "mercadopago"
   },
-  subscriptions: [
-    { plan_code: "coffee-monthly" }
+  line_items: [
+    { <line-item-data> }
   ]
 }
 invoice_collection = @client.create_purchase(body: purchase)
@@ -100,13 +101,15 @@ Mercado Pago requires consumer authentication, and so interacting with Recurly.j
 
 This initial call will return different behavior in production than in sandbox.
 
+You will need to follow this step for every Mercado Pago one-time line item charge as this APM does not allow billing info storage for one-click payments. Ensure you make a Mercado Pago button option that follows the Recurly.js flow for customers who wish to use this method.
+
 ### Step 3: Interact with Recurly.js
 
 You can follow along in our 3DS Redirect Guide, starting at Step 3: [Recurly.js Token-ID Redirect Guide](https://docs.recurly.com/recurly-subscriptions/docs/3d-secure-20-integration-guide#/step-3-process-the-responsew)
 
 ### Step 4: Submit a new Purchase request
 
-Once the user has interacted with the modal, and you have a `three_d_secure_action_result_token_id` from Recurly.js, you must resubmit your original request with the results token ID.
+Once the user has interacted with the modal, and you have a `three_d_secure_action_result_token_id` from Recurly.js, you must resubmit your original request with the results token ID and the `store_billing_info` param set to false.
 
 Use the `three_d_secure_action_result_token_id` from Step 3 in a new API call (e.g., Create Purchase) to finalize authentication. The account/billing info must match the original request. Changing these details may cause a token mismatch error.
 
@@ -114,10 +117,9 @@ You JSON payload may look like this:
 
 ```json
 {
-    "subscriptions": [
+    "line_items": [
 		{
-			"plan_code": "monthly-plan" 
-
+		<line-item-details>
 		}
 	],
     "account": {
@@ -135,10 +137,11 @@ You JSON payload may look like this:
                 "phone":"123456790"
             },
             "type":"mercadopago",
+            "store_billing_info": false,
             "three_d_secure_action_result_token_id":"action-result-id"
         }
     },
-    "currency": "BRL"
+    "currency": "MXN"
 }
 ```
 
@@ -146,18 +149,18 @@ You JSON payload may look like this:
 
 ### Step 4: Verify and finish
 
-After a successful purchase, you can confirm the details via the Recurly Admin UI or by calling Recurly’s API to list your new account, subscription, or invoice.
+After a successful purchase, you can confirm the details via the Recurly Admin UI or by calling Recurly’s API to list your new account and invoice.
 
 ### Step 5: Listen for webhooks
 
-After a successful signup, there will be several webhooks you should listen to in order to ensure you are enabling access to features on in your environment, and disabling access should a consumer decide to cancel their subscription from within their mobile banking application.
+After a successful signup, there will be several webhooks you should listen to in order to ensure you are enabling access to features on in your environment, and disabling access if necessary.
 
 ## Sandbox behavior
 
-In Sandbox, the modal will display the Ebanx specific sandbox UI, and manually pressing buttons to simulate proper enrollments is required. You can submit accepted enrollments as well as deny or decline enrollments in sandbox.
+In Sandbox, the modal will display the Ebanx specific sandbox UI, and manually clicking buttons to simulate proper authentication is required. You can approve or decline transactions in the modal to test different scenarios.
 
 ## Next steps
 
-Now that you can create new subscriptions, explore payment method guide to explore other use cases and limitations related to the Mercado Pago payment method.
+Now that you can create new line item charges, explore payment method guide to explore other use cases and limitations related to the Mercado Pago payment method.
 
 <br />
