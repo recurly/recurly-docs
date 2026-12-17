@@ -169,8 +169,9 @@ purchase = {
         "billing_info": {
             "first_name": "Benjamin",
             "last_name": "Du Monde",
-            "type": "upi-autopay", # Omit for VPA usage
-            "authentication_method": "qr-code", # Choose qr-code or app-deep-links; omit for VPA usage
+            "type": "upi-autopay", 
+            "store_billing_info": false,
+            "authentication_method": "qr-code", # Choose qr-code or app-deep-links
             "address": {
                 "street1": "44/1 Bharat Apartment 4C 5th Main Road",
                 "city": "Bengaluru",
@@ -179,17 +180,11 @@ purchase = {
                 "country": "IN",
                 "phone": "1234679099"
             },
-            "gateway_code": "gateway-code",
-            "payment_gateway_references": [  # Omit list for QR or App Intents
-                {
-                    "token": "vpa-value",
-                    "reference_type": "upi_vpa"
-                }
-            ]
+            "gateway_code": "gateway-code"
         }
     },
-    "subscriptions": [
-        {"plan_code": "coffee-monthly"}
+    "line_items": [
+        {<line-item-details>}
     ]
 }
 
