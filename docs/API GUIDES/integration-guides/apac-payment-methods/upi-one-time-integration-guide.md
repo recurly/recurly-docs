@@ -31,7 +31,7 @@ This guide shows you how to use the [Purchase endpoint](https://developers.recur
 
 # Creating Purchases&#x20;
 
-UPI Supports 3 modes:&#x20;
+UPI Supports 2 modes:&#x20;
 
 - QR Code&#x20;
 - App Deep Links (Intent)
