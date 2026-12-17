@@ -143,7 +143,7 @@ billing.setStoreBillingInfo(false);
 account.setBillingInfo(billing);
 purchase.setAccount(account);
 
-// line_items from the Ruby example
+// Line Items
 AdjustmentPurchase lineItem = new AdjustmentPurchase();
 // <line-item-data>
 purchase.setAdjustments(List.of(lineItem));
