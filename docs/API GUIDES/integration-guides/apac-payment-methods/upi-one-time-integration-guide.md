@@ -261,10 +261,7 @@ var purchaseReq = new PurchaseCreate()
             GatewayCode = "gateway-code"
         }
     },
-    Subscriptions = new List<SubscriptionPurchase>()
-    {
-        new SubscriptionPurchase() { PlanCode = "coffee-monthly" }
-    }
+    Adjustments = new List<AdjustmentPurchase> { lineItem }
 };
 
 InvoiceCollection collection = client.CreatePurchase(purchaseReq);
