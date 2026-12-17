@@ -149,7 +149,7 @@ After a successful purchase, you can confirm the details via the Recurly Admin U
 
 ### Step 5: Listen for webhooks
 
-After a successful signup, there will be several webhooks you should listen to in order to ensure you are enabling access to features on in your environment, and disabling access should a consumer decide to cancel their subscription from within their mobile banking applicaiton.
+After a successful signup, there will be several webhooks you should listen to in order to ensure you are enabling access to features on in your environment, and disabling access should a consumer decide to cancel their subscription from within their mobile banking application.
 
 ## Sandbox behavior
 
