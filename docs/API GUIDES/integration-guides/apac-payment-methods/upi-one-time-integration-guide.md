@@ -138,6 +138,7 @@ const purchaseReq = {
       first_name: "Benjamin",
       last_name: "Du Monde",
       type: "upi-autopay", // Omit for VPA usage
+      store_billing_info: false,
       authentication_method: "qr-code", // qr-code or app-deep-links; omit for VPA usage
       address: {
         street1: "44/1 Bharat Apartment 4C 5th Main Road",
@@ -147,17 +148,11 @@ const purchaseReq = {
         country: "IN",
         phone: "1234679099"
       },
-      gateway_code: "gateway-code",
-      payment_gateway_references: [   // Omit for QR or App Intent flows
-        {
-          token: "vpa-value",
-          reference_type: "upi_vpa"
-        }
-      ]
+      gateway_code: "gateway-code"
     }
   },
-  subscriptions: [
-    { plan_code: "coffee-monthly" }
+  line_items: [
+    { <line-item-charges> }
   ]
 };
 
