@@ -274,20 +274,22 @@ body { background: #ffffff !important; }
         <h3>Your success deserves a spotlight</h3>
         <p>Just like a star crowns the top of the tree, Recurly merchants are earning their own crowning moments. Merchants on our platform average an 18x return on investment, and more than 130 customers have reached 20x revenue growth.</p>
 <p><strong>Those are numbers worth celebrating!</strong></p>
-        <p>Check out our brand new Customer Awards Program and tell your team's story! The very first award could be yours!</p>
+        <p>Check out our brand new Customer Awards Program and tell your team's story! The very first award could be yours! <strong>The button is below the form! Fill that out first to confirm your visit, and you'll earn your points!</strong></p>
       </div>
     </div>
 
-    <div class="rc-cta-wrap rc-rise-3">
-      <a href="https://recurly.com/recurly-customer-awards/" class="rc-btn-path" target="_blank" rel="noopener">Visit the Customer Awards page <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-      <span class="rc-cta-note">Opens in a new tab</span>
-    </div>
+
 
     <!-- CONFIRM -->
     <div class="rc-section-head rc-rise-4"><i class="fa-solid fa-circle-check"></i><h2>Confirm your visit</h2></div>
     <p class="rc-form-intro rc-rise-4">Let us know you stopped by the Customer Awards page to add your final 25 points.</p>
     <div class="rc-form-box rc-rise-4">
       <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSd-8_vU--CVYttB3aHr5T6FjKMy5K0lrCn9liaz5MiJg3KJuQ/viewform?embedded=true" width="100%" height="885" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+    </div>
+
+    <div class="rc-cta-wrap rc-rise-3">
+      <a href="https://recurly.com/recurly-customer-awards/" class="rc-btn-path" target="_blank" rel="noopener">Visit the Customer Awards page <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      <span class="rc-cta-note">Opens in a new tab</span>
     </div>
 
     <!-- CLOSING -->
