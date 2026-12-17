@@ -68,7 +68,7 @@ metadata:
 
 <ul class="rp-list">
   <li>You must have the <code>Enable store_billing_info on purchase requests</code> feature flag enabled — contact <a href="mailto:support@recurly.com">support@recurly.com</a> to have it turned on</li>
-  <li>You must be using the Purchases or Purchases/Authorize endpoints. GCash only supports the Purchases endpoint, while cards can use either</li>
+  <li>You must be using the Purchases or Purchases/Authorize endpoints. GCash, UPI, Pix, and Mercado Pago only support the Purchases endpoint, while cards can use either</li>
   <li>You must pass the <code>billing_info.store_billing_info</code> field set to <code>false</code></li>
   <li>You must be using a supported gateway and payment method — see Limitations above</li>
 </ul>
