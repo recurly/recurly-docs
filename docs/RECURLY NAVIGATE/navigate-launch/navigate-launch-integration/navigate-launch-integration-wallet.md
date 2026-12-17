@@ -369,7 +369,7 @@ details.rc-quiz-reveal > summary { font-size: .82rem; font-weight: 700; color: v
     <a href="https://docs.recurly.com/recurly-subscriptions/docs/navigate-launch-integration-testing-lifecycle" class="rc-sticky-link"><span class="rc-step-badge">8</span> Testing: lifecycle</a>
     <a href="https://docs.recurly.com/recurly-subscriptions/docs/navigate-launch-integration-testing-systems" class="rc-sticky-link"><span class="rc-step-badge">9</span> Testing: systems</a>
     <a href="https://docs.recurly.com/recurly-subscriptions/docs/navigate-launch-integration-review" class="rc-sticky-link"><span class="rc-step-badge">10</span> Review &amp; resources</a>
-    <a href="https://docs.recurly.com/recurly-subscriptions/docs/navigate-launch-integration" class="rc-sticky-link"><img src="https://files.readme.io/8e6d7690e1683e5627378d61ec2a127d950fa23c8eeb18b7ef0c6511dc927d45-Return_icon.png" alt=""> Back to Path Start</a>
+
   </div></div></div>
 </details>
 
