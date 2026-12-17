@@ -230,6 +230,10 @@ purchase.setAccount(account);
 InvoiceCollection collection = client.createPurchase(purchase);
 ```
 ```csharp
+var lineItem = new AdjustmentPurchase
+{
+    // <line-item-data>
+};
 var purchaseReq = new PurchaseCreate()
 {
     Currency = "INR",
