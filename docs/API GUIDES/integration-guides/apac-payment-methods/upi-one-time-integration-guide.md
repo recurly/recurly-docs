@@ -243,8 +243,8 @@ var purchaseReq = new PurchaseCreate()
         {
             FirstName = "Benjamin",
             LastName = "Du Monde",
-            Type = "upi-autopay",  // Omit for VPA usage
-            AuthenticationMethod = "qr-code",  // qr-code or app-deep-links; omit for VPA usage
+            Type = "upi-autopay", 
+            AuthenticationMethod = "qr-code",  // qr-code or app-deep-links
             Address = new AddressInfo()
             {
                 Street1 = "44/1 Bharat Apartment 4C 5th Main Road",
@@ -254,15 +254,7 @@ var purchaseReq = new PurchaseCreate()
                 Country = "IN",
                 Phone = "1234679099"
             },
-            GatewayCode = "gateway-code",
-            PaymentGatewayReferences = new List<PaymentGatewayReferenceInfo>() // Omit for QR or App Intent flows
-            {
-                new PaymentGatewayReferenceInfo()
-                {
-                    Token = "vpa-value",
-                    ReferenceType = "upi_vpa"
-                }
-            }
+            GatewayCode = "gateway-code"
         }
     },
     Subscriptions = new List<SubscriptionPurchase>()
