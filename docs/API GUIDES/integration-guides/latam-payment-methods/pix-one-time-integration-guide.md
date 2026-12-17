@@ -4,7 +4,7 @@ excerpt: >-
   Create one time charges via Purchase API using Pix with QR code rendering and
   Ebanx sandbox simulation.
 deprecated: false
-hidden: true
+hidden: false
 metadata:
   robots: index
 ---
