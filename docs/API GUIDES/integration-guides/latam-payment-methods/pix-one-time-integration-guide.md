@@ -92,12 +92,13 @@ let purchaseReq = {
         phone: "1234679099"
       },
       tax_identifier: "brazilian-cpf-value",
-      tax_identifier_type: "cpf"
+      tax_identifier_type: "cpf",
+      store_billing_info: false
     },
     type: "pix-automatico"
   },
-  subscriptions: [
-    { plan_code: "coffee-monthly" }
+  line_items: [
+    { <line-item-details> }
   ]
 };
 let invoiceCollection = await client.createPurchase(purchaseReq)
@@ -120,58 +121,66 @@ purchase = {
                 "phone": "1234679099"
             },
             "tax_identifier": "brazilian-cpf-value",
-            "tax_identifier_type": "cpf"
+            "tax_identifier_type": "cpf",
+            "store_billing_info": false
         },
         "type": "pix-automatico",
     },
-    "subscriptions": [
-        {"plan_code": "coffee-monthly"}
+    "line_items": [
+        {<line-item-details>}
     ]
 }
 invoice_collection = client.create_purchase(purchase)
 ```
 ```java
-purchase = PurchaseCreate.new
-purchase.currency = "BRL"
+PurchaseCreate purchase = new PurchaseCreate();
+purchase.setCurrency("BRL");
 
-account = AccountPurchase.new
-account.code = "bdumonde"
-account.first_name = "Benjamin"
-account.last_name = "Du Monde"
-account.email = "bdumonde@example.com"
-account.type = "pix-automatico"
+AccountPurchase account = new AccountPurchase();
+account.setCode("bdumonde");
+account.setFirstName("Benjamin");
+account.setLastName("Du Monde");
+account.setEmail("bdumonde@example.com");
+account.setType("pix-automatico");
 
-billing = BillingInfoCreate.new
-billing.street1 = "Avenida Nipo-brasileira 1007"
-billing.city = "Braganca Paulista"
-billing.region = "BR"
-billing.postal_code = "123456"
-billing.country = "BR"
-billing.phone = "1234679099"
-billing.tax_identifier = "brazilian-cpf-value"
-billing.tax_identifier_type = "cpf"
+BillingInfoCreate billing = new BillingInfoCreate();
+billing.setStreet1("Avenida Nipo-brasileira 1007");
+billing.setCity("Braganca Paulista");
+billing.setRegion("BR");
+billing.setPostalCode("123456");
+billing.setCountry("BR");
+billing.setPhone("1234679099");
+billing.setTaxIdentifier("brazilian-cpf-value");
+billing.setTaxIdentifierType("cpf");
+billing.setStoreBillingInfo(false);
 
-account.billing_info = billing
-purchase.account = account
+account.setBillingInfo(billing);
+purchase.setAccount(account);
 
-sub = SubscriptionPurchase.new
-sub.plan_code = "coffee-monthly"
-purchase.subscriptions = [sub]
+// line_items from the Ruby example
+AdjustmentPurchase lineItem = new AdjustmentPurchase();
+// <line-item-details>
+purchase.setAdjustments(List.of(lineItem));
 
-InvoiceCollection collection = client.createPurchase(purchase);
+InvoiceCollection invoiceCollection = client.createPurchase(purchase);
 ```
 ```csharp
-var purchaseReq = new PurchaseCreate()
+var lineItem = new AdjustmentPurchase
+{
+    // <line-item-details>
+};
+
+var purchase = new PurchaseCreate
 {
     Currency = "BRL",
-    Account = new AccountPurchase()
+    Account = new AccountPurchase
     {
         Code = "bdumonde",
         FirstName = "Benjamin",
         LastName = "Du Monde",
         Email = "bdumonde@example.com",
         Type = "pix-automatico",
-        BillingInfo = new BillingInfoCreate()
+        BillingInfo = new BillingInfoCreate
         {
             Street1 = "Avenida Nipo-brasileira 1007",
             City = "Braganca Paulista",
@@ -180,16 +189,14 @@ var purchaseReq = new PurchaseCreate()
             Country = "BR",
             Phone = "1234679099",
             TaxIdentifier = "brazilian-cpf-value",
-            TaxIdentifierType = "cpf"
+            TaxIdentifierType = "cpf",
+            StoreBillingInfo = false
         }
     },
-    
-    Subscriptions = new List<SubscriptionPurchase>()
-    {
-        new SubscriptionPurchase { PlanCode = "coffee-monthly" }
-    }
+    Adjustments = new List<AdjustmentPurchase> { lineItem }
 };
-InvoiceCollection collection = client.CreatePurchase(purchaseReq);
+
+InvoiceCollection invoiceCollection = client.CreatePurchase(purchase);
 ```
 
 > **Tip:** Many more parameters are available. See the <Anchor label="Create Purchase" target="_blank" href="https://developers.recurly.com/api/latest/#operation/create_purchase">Create Purchase</Anchor> reference to learn more.
