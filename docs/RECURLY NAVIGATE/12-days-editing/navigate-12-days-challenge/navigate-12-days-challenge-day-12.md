@@ -300,14 +300,7 @@ body { background: #ffffff !important; }
       <span class="rc-close-pill"><i class="fa-solid fa-gift"></i> Final results on December 23</span>
     </div>
 
-    <!-- FUN FACT -->
-    <div class="rc-fact rc-rise-4">
-      <div class="rc-fact-icon"><i class="fa-solid fa-lightbulb"></i></div>
-      <div>
-        <strong>Did you know?</strong>
-        <p>Just like a star crowns the top of the tree to celebrate the season's greatest achievements, Recurly merchants are earning their own crowning moments, with an average 18x return on investment and over 130 customers achieving 20x revenue growth.</p>
-      </div>
-    </div>
+ 
 
     <!-- NAVIGATION -->
     <div class="rc-lp-nav rc-rise-4">
