@@ -396,7 +396,7 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
         
       </div>
     </div>
-    <div id="expansion" class="rc-category" style="display: none;">
+    <div id="expansion" class="rc-category">
       <h2><i class="fa-solid fa-globe rc-fa-section"></i> Global expansion</h2>
       <div class="rc-path-list">
         <a href="#" class="rc-path-card">
@@ -404,7 +404,7 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
             <img src="https://files.readme.io/38bdbe95e36b4d13be3787855b9a3f2753d18eee342589915213b61a2e07e508-Scale-icon-black.png" alt="Scale icon">
           </div>
           <div class="rc-path-content">
-            <h3>Currency &amp; localization</h3>
+            <h3>Global payments expansion</h3>
             <p>Go global with ease. Configure multi-currency support and localize your checkout experience to meet international customer expectations.</p>
           </div>
           <div class="rc-path-arrow">Start path →</div>
