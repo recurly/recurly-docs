@@ -131,15 +131,15 @@ body { background: #ffffff !important; }
       <div class="rc-frost rc-frost-top"></div>
 
       <div><span class="rc-hero-pill"><i class="fa-solid fa-tree"></i> Sleigh your success</span></div>
-      <h1>Oops! This task is still locked</h1>
-      <p>Good things come to those who wait. We'll send you an email at 10 am CT the day these points are available to earn!</p>
+      <h1>The challenge is officially closed.</h1>
+      <p>Final scores will be emails and challenge winners will be notified on December 23. Thank you for participating! We'll keep you posted for next year's 12 Days event.</p>
      
       <div class="rc-frost rc-frost-bottom"></div>
     </div>
 
     <!-- LARGE CTA -->
     <div class="rc-cta-large rc-rise-3">
-      <a href="https://docs.recurly.com/recurly-subscriptions/docs/navigate-12-days-challenge" class="rc-btn-large"><i class="fa-solid fa-house"></i> Return to challenge home</a>
+      <a href="https://docs.recurly.com/recurly-subscriptions/docs/navigate-home" class="rc-btn-large"><i class="fa-solid fa-house"></i> Return to Navigate home</a>
     </div>
 
   </div>
