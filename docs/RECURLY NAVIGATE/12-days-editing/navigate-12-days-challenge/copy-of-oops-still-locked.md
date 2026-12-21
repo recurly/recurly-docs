@@ -1,5 +1,5 @@
 ---
-title: Copy of Oops! Still locked.
+title: Navigate 12-day challenge closed
 deprecated: false
 hidden: true
 metadata:
