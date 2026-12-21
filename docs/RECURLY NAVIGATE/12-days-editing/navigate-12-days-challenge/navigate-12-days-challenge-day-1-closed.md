@@ -2,6 +2,8 @@
 title: 'Day 1: Defending your workshop'
 deprecated: false
 hidden: true
+link:
+  new_tab: false
 metadata:
   robots: index
 ---
