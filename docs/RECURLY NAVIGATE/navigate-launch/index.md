@@ -371,25 +371,18 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
       </div>
     </div>
 
-    <div id="technical" class="rc-category" style="display: none;">
+    <div id="technical" class="rc-category">
       <h2><i class="fa-solid fa-gear rc-fa-section"></i> Technical setup</h2>
       <div class="rc-path-list">
-        <a href="#" class="rc-path-card">
+        <a href="https://docs.recurly.com/recurly-subscriptions/docs/navigate-launch-easy-html-guide" class="rc-path-card">
           <div class="rc-path-icon"><img src="https://files.readme.io/41c9ced85b9940e8600982eafb33c6d68fc11d01dd9f2fc7611155c43ce3d3fe-Launch-icon-black.png" alt="Launch" style="opacity:.6;" /></div>
           <div class="rc-path-content">
-            <h3>API &amp; Webhook fundamentals</h3>
-            <p>Learn how to authenticate, connect your backend architecture, and listen to real-time Recurly events seamlessly.</p>
+            <h3>Easy HTML guide</h3>
+            <p>Learn how to brand your Recurly email templates using step-by-step instructions to perfectly customize your billing emails.</p>
           </div>
           <div class="rc-path-arrow">Start path →</div>
         </a>
-        <a href="#" class="rc-path-card">
-          <div class="rc-path-icon"><img src="https://files.readme.io/41c9ced85b9940e8600982eafb33c6d68fc11d01dd9f2fc7611155c43ce3d3fe-Launch-icon-black.png" alt="Launch" style="opacity:.6;" /></div>
-          <div class="rc-path-content">
-            <h3>Data migration guide</h3>
-            <p>Step-by-step instructions for importing your existing customer data, billing information, and active subscriptions securely into Recurly.</p>
-          </div>
-          <div class="rc-path-arrow">Start path →</div>
-        </a>
+     
       </div>
     </div>
 
@@ -424,5 +417,3 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
   </div>
 </div>
 `}</HTMLBlock>
-
-<br />
