@@ -415,11 +415,11 @@ details.rc-sticky-nav-wrap[open] .rc-nav-drawer { grid-template-rows: 1fr; }
           </div>
           <div class="rc-path-content">
             <h3>Payment methods by region</h3>
-            <p>Offer the methods your customers prefer. Learn how to enable and manage alternative payment methods (APMs) globally.</p>
+            <p>Which local payment methods matter where, and how to turn them on in Recurly.</p>
           </div>
           <div class="rc-path-arrow">Start path →</div>
         </a>
-        <a href="#" class="rc-path-card">
+        <a href="https://docs.recurly.com/recurly-subscriptions/docs/navigate-scale-payment-methods-region" class="rc-path-card">
           <div class="rc-path-icon">
             <img src="https://files.readme.io/38bdbe95e36b4d13be3787855b9a3f2753d18eee342589915213b61a2e07e508-Scale-icon-black.png" alt="Scale icon">
           </div>
