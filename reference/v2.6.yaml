@@ -129,7 +129,10 @@ info:
     Javascript code exposed to browsers.
 
     </div>
-       Recurly supports the use of multiple Private API keys, which can be used to integrate third party services using unique, controlled credentials.
+       
+    Recurly supports the use of multiple Private API keys, which can be used to
+    integrate third party services using unique, controlled credentials.
+
 
     **Limits & Pricing**
 
@@ -180,7 +183,9 @@ info:
     When creating a private key, you will have the option to set the key to
     “read-only”. This means the API key may make GET requests but cannot not
     PUT, POST or DELETE requests.
-       # API Versioning
+       
+    # API Versioning
+
     Recurly strives to provide developers with stable APIs to integrate against
     while still being able to provide new and expanded functionality. To balance
     these two goals we provide different API versions and only add new features
@@ -228,7 +233,11 @@ info:
     this documentation.
 
     </div>
-       When making requests to Recurly, your request should specify the desired API version using the `X-Api-Version` header:
+       
+
+    When making requests to Recurly, your request should specify the desired API
+    version using the `X-Api-Version` header:
+
     ```
 
     X-Api-Version: 2.6
@@ -289,7 +298,9 @@ info:
 
     A complete list of changes for all versions is available on the [API Release
     Notes](https://recurly.com/developers/pages/api-v2/release-notes.html) page.
-       # Pagination
+       
+    # Pagination
+
     ##### Number of Records
 
     Endpoints that return a list of resources will include a header indicating
@@ -323,9 +334,17 @@ info:
 
     ```
 
-    Status: 200 OKX-Records: 204Link:
+    Status: 200 OK
+
+    X-Records: 204
+
+    Link:
     <https://your-subdomain.recurly.com/v2/accounts?cursor=1972702718353176814%3A1465932489>;
-    rel="next"ETag: "a4b0568a2278bc591ceb64b31547eb78"```
+    rel="next"
+
+    ETag: "a4b0568a2278bc591ceb64b31547eb78"
+
+    ```
 
 
     The `cursor` parameter is a time-based pointer indicating where to resume
@@ -364,7 +383,10 @@ info:
     `sort=updated_at&end_time=2016-03-01`.
 
     </div>
-       ##### Examples
+       
+
+    ##### Examples
+
     This will return accounts that were created on or before 2016-01-01 0:00 UTC
     in descending order of creation date:
 
@@ -402,7 +424,10 @@ info:
     move up to the beginning of the list, meaning you would miss results.
 
     </div>
-       <div class="codewrap" markdown="1">
+       
+
+    <div class="codewrap" markdown="1">
+
     <div class="codetabs">
 
     <p class="codetab codetab--php" data-tab="php">PHP</p>
@@ -475,9 +500,11 @@ info:
 
     ```ruby
 
-    # When accessing a sub resource with a many-to-one relation# to the parent
-    model, the attribute returns a Recurly::Resource::Pager.# For example, take
-    Account -> Invoices
+    # When accessing a sub resource with a many-to-one relation
+
+    # to the parent model, the attribute returns a Recurly::Resource::Pager.
+
+    # For example, take Account -> Invoices
 
 
     account = Recurly::Account.find('my_account_code')
@@ -608,7 +635,10 @@ info:
     records. It does not provide pagination functionality by default.
 
     </div>
-          # Rate Limits
+       
+       
+    # Rate Limits
+
     In order to provide a fast response time to all our customers, we may rate
     limit excessive requests. By default, new Recurly sites have the following
     API rate limits:
@@ -667,7 +697,9 @@ info:
     Finally, the `X-RateLimit-Reset` header contains a timestamp for when the
     current window will completely reset assuming no further API requests are
     made.
-       # HTTP Status Codes
+       
+    # HTTP Status Codes
+
     **SUCCESSFUL STATUS CODES (2XX)**
 
 
