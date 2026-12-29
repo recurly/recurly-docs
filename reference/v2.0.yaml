@@ -171,7 +171,9 @@ info:
     When creating a private key, you will have the option to set the key to
     “read-only”. This means the end-user of the API key may make GET requests
     but cannot use PUT or POST requests.
-       # API Versioning
+       
+    # API Versioning
+
     Recurly strives to provide developers with stable APIs to integrate against
     while still being able to provide new and expanded functionality. To balance
     these two goals we provide different API versions and only add new features
@@ -218,7 +220,10 @@ info:
     this documentation.
 
     </div>
-       When making requests to Recurly, your request should specify the desired API version using the `X-Api-Version` header:
+       
+    When making requests to Recurly, your request should specify the desired API
+    version using the `X-Api-Version` header:
+
     ```
 
     X-Api-Version: 2.0
@@ -257,7 +262,9 @@ info:
 
     A complete list of changes for all versions is available on the [API Release
     Notes](https://recurly.com/developers/pages/api-v2/release-notes.html) page.
-       # HTTP Status Codes
+       
+    # HTTP Status Codes
+
     **SUCCESSFUL STATUS CODES (2XX)**
 
 
@@ -382,7 +389,9 @@ info:
     </error>
 
     ```
-       # Pagination
+       
+    # Pagination
+
     ##### Number of Records
 
     Endpoints that return a list of resources will include a header indicating
@@ -531,9 +540,11 @@ info:
 
     ```ruby
 
-    # When accessing a sub resource with a many-to-one relation# to the parent
-    model, the attribute returns a Recurly::Resource::Pager.# For example, take
-    Account -> Invoices
+    # When accessing a sub resource with a many-to-one relation
+
+    # to the parent model, the attribute returns a Recurly::Resource::Pager.
+
+    # For example, take Account -> Invoices
 
 
     account = Recurly::Account.find('my_account_code')
@@ -643,7 +654,10 @@ info:
     pagination functionality by default.
 
     </div>
-          # Rate Limits
+       
+       
+    # Rate Limits
+
     In order to provide a fast response time to all our customers, we may rate
     limit excessive requests. By default, new Recurly sites have the following
     API rate limits:
@@ -694,7 +708,9 @@ info:
     Finally, the `X-RateLimit-Reset` header contains a timestamp for when the
     current window will completely reset assuming no further API requests are
     made.
-       # API Validation Errors
+       
+    # API Validation Errors
+
     If the requested create, update, or delete cannot be performed due to
     validation errors, the server returns a `422 Unprocessable Entity` response
     with an array of the validation errors:
