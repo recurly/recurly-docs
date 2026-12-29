@@ -65,7 +65,10 @@ info:
     key to replace your existing API key and maintain API access continuity.
 
     </div>
-       ##### Calculating your own authorization header
+       
+
+    ##### Calculating your own authorization header
+
     Most programming languages encode the authorization header automatically.
     With HTTP Basic Authentication, the `Authorization` header is a string
     containing a Base-64 encoded username and password. In the case of Recurly’s
@@ -111,7 +114,9 @@ info:
     Bad Request. This commonly occurs when ampersands are not correctly encoded
     in the text of your request. Please inspect the body of the response for
     more details regarding the error.
-       # HTTP Status Codes
+       
+    # HTTP Status Codes
+
     **SUCCESSFUL STATUS CODES (2XX)**
 
 
@@ -236,7 +241,9 @@ info:
     </error>
 
     ```
-       # Pagination
+       
+    # Pagination
+
     ##### Number of Records
 
     Endpoints that return a list of resources will include a header indicating
@@ -313,7 +320,9 @@ info:
     ETag: "c7431fcfc386fd59ee6c3c2e9ac2a30c"
 
     ```
-       # Rate Limits
+       
+    # Rate Limits
+
     In order to provide a fast response time to all our customers, we may rate
     limit excessive requests. By default, new Recurly sites have the following
     API rate limits:
@@ -364,7 +373,9 @@ info:
     Finally, the `X-RateLimit-Reset` header contains a timestamp for when the
     current window will completely reset assuming no further API requests are
     made.
-       # API Validation Errors
+       
+    # API Validation Errors
+
     f the requested create, update, or delete cannot be performed due to
     validation errors, the server returns a `422 Unprocessable Entity` response
     with an array of the validation errors:
